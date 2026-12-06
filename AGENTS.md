@@ -7,6 +7,7 @@ Guia para agentes de código neste repositório. Veja o `README.md` para a visã
 - Scripts independentes na raiz, um por etapa: `segment.py` → `density.py` → `scale.py` → `diffusion.py` → `emission.py`.
 - Cada script tem um docstring no topo com o modelo físico, as hipóteses, as saídas e exemplos. Mantenha-o atualizado ao mudar o comportamento.
 - Saídas ficam em `output/segmentation/<entrada>/`; cada analisador grava na sua própria subpasta (`density/`, `scale/`, ...).
+- `wind.py` é um módulo auxiliar, não uma etapa: lê o vento do ERA5 para o `emission.py --era5`. Dados georreferenciados (ERA5, posição, horário, azimute da câmera) são sempre **opcionais**: sem eles o pipeline deve rodar como antes, e o pacote `netCDF4` só é importado quando `--era5` é usado.
 
 ## Regras
 
