@@ -18,6 +18,10 @@ emissão.
 `diffusion.py` e `emission.py` leem `scale/scale.json` quando `--scale` não é dado.
 Em vídeo, a velocidade do vento é medida por fluxo óptico; em imagem, informe `--wind`.
 
+**Vento do ERA5 (opcional).** O `emission.py` aceita um arquivo do ERA5 (`--era5`, .nc ou o .zip
+do Copernicus CDS) com o horário e a posição da fonte. O `wind.py` interpola o vento no local e
+no horário e o leva à altura da pluma. Sem esses dados, tudo funciona como antes.
+
 ## Instalação
 
 ```bash
