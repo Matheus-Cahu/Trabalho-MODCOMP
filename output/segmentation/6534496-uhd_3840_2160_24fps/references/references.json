@@ -1,0 +1,1938 @@
+{
+  "video": "6534496-uhd_3840_2160_24fps.mp4",
+  "width": 3840,
+  "height": 2160,
+  "stride": 1,
+  "frames": [
+    {
+      "source_frame": 0,
+      "frame": 0,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9609,
+          "box_xyxy": [
+            1662,
+            1178,
+            1977,
+            1619
+          ],
+          "height_px": 442,
+          "width_px": 316,
+          "foot_xy": [
+            1819.5,
+            1619
+          ],
+          "area_px": 101504,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.957,
+          "box_xyxy": [
+            2080,
+            1222,
+            2435,
+            1717
+          ],
+          "height_px": 496,
+          "width_px": 356,
+          "foot_xy": [
+            2257.5,
+            1717
+          ],
+          "area_px": 131672,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8516,
+          "box_xyxy": [
+            3596,
+            1418,
+            3785,
+            1483
+          ],
+          "height_px": 66,
+          "width_px": 190,
+          "foot_xy": [
+            3690.5,
+            1483
+          ],
+          "area_px": 7940,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8477,
+          "box_xyxy": [
+            3640,
+            1494,
+            3759,
+            1551
+          ],
+          "height_px": 58,
+          "width_px": 120,
+          "foot_xy": [
+            3699.5,
+            1551
+          ],
+          "area_px": 4960,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.8438,
+          "box_xyxy": [
+            2534,
+            1396,
+            2639,
+            1507
+          ],
+          "height_px": 112,
+          "width_px": 106,
+          "foot_xy": [
+            2586.5,
+            1507
+          ],
+          "area_px": 9944,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8359,
+          "box_xyxy": [
+            3054,
+            1508,
+            3159,
+            1567
+          ],
+          "height_px": 60,
+          "width_px": 106,
+          "foot_xy": [
+            3106.5,
+            1567
+          ],
+          "area_px": 4960,
+          "touches_border": false
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8203,
+          "box_xyxy": [
+            3520,
+            1398,
+            3653,
+            1447
+          ],
+          "height_px": 50,
+          "width_px": 134,
+          "foot_xy": [
+            3586.5,
+            1447
+          ],
+          "area_px": 4692,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8125,
+          "box_xyxy": [
+            3384,
+            1372,
+            3493,
+            1409
+          ],
+          "height_px": 38,
+          "width_px": 110,
+          "foot_xy": [
+            3438.5,
+            1409
+          ],
+          "area_px": 3448,
+          "touches_border": false
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7695,
+          "box_xyxy": [
+            2380,
+            1372,
+            2519,
+            1453
+          ],
+          "height_px": 82,
+          "width_px": 140,
+          "foot_xy": [
+            2449.5,
+            1453
+          ],
+          "area_px": 7848,
+          "touches_border": false
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7578,
+          "box_xyxy": [
+            2642,
+            1568,
+            2839,
+            1647
+          ],
+          "height_px": 80,
+          "width_px": 198,
+          "foot_xy": [
+            2740.5,
+            1647
+          ],
+          "area_px": 11680,
+          "touches_border": false
+        },
+        {
+          "id": 10,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.75,
+          "box_xyxy": [
+            2826,
+            1470,
+            2919,
+            1527
+          ],
+          "height_px": 58,
+          "width_px": 94,
+          "foot_xy": [
+            2872.5,
+            1527
+          ],
+          "area_px": 4280,
+          "touches_border": false
+        },
+        {
+          "id": 11,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.7422,
+          "box_xyxy": [
+            2610,
+            1366,
+            2705,
+            1427
+          ],
+          "height_px": 62,
+          "width_px": 96,
+          "foot_xy": [
+            2657.5,
+            1427
+          ],
+          "area_px": 4532,
+          "touches_border": false
+        },
+        {
+          "id": 12,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7148,
+          "box_xyxy": [
+            3440,
+            1454,
+            3479,
+            1483
+          ],
+          "height_px": 30,
+          "width_px": 40,
+          "foot_xy": [
+            3459.5,
+            1483
+          ],
+          "area_px": 1136,
+          "touches_border": false
+        },
+        {
+          "id": 13,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6602,
+          "box_xyxy": [
+            3040,
+            1306,
+            3093,
+            1341
+          ],
+          "height_px": 36,
+          "width_px": 54,
+          "foot_xy": [
+            3066.5,
+            1341
+          ],
+          "area_px": 1656,
+          "touches_border": false
+        },
+        {
+          "id": 14,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6211,
+          "box_xyxy": [
+            2826,
+            1546,
+            2893,
+            1589
+          ],
+          "height_px": 44,
+          "width_px": 68,
+          "foot_xy": [
+            2859.5,
+            1589
+          ],
+          "area_px": 1944,
+          "touches_border": false
+        },
+        {
+          "id": 15,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6094,
+          "box_xyxy": [
+            2774,
+            1290,
+            3025,
+            1335
+          ],
+          "height_px": 46,
+          "width_px": 252,
+          "foot_xy": [
+            2899.5,
+            1335
+          ],
+          "area_px": 7308,
+          "touches_border": false
+        },
+        {
+          "id": 16,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6016,
+          "box_xyxy": [
+            1134,
+            1394,
+            1173,
+            1455
+          ],
+          "height_px": 62,
+          "width_px": 40,
+          "foot_xy": [
+            1153.5,
+            1455
+          ],
+          "area_px": 2312,
+          "touches_border": false
+        },
+        {
+          "id": 17,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6016,
+          "box_xyxy": [
+            2774,
+            1542,
+            2839,
+            1581
+          ],
+          "height_px": 40,
+          "width_px": 66,
+          "foot_xy": [
+            2806.5,
+            1581
+          ],
+          "area_px": 1696,
+          "touches_border": false
+        },
+        {
+          "id": 18,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5586,
+          "box_xyxy": [
+            2732,
+            1530,
+            2785,
+            1573
+          ],
+          "height_px": 44,
+          "width_px": 54,
+          "foot_xy": [
+            2758.5,
+            1573
+          ],
+          "area_px": 1624,
+          "touches_border": false
+        },
+        {
+          "id": 19,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.543,
+          "box_xyxy": [
+            2664,
+            1462,
+            2745,
+            1513
+          ],
+          "height_px": 52,
+          "width_px": 82,
+          "foot_xy": [
+            2704.5,
+            1513
+          ],
+          "area_px": 3260,
+          "touches_border": false
+        },
+        {
+          "id": 20,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5391,
+          "box_xyxy": [
+            2866,
+            1448,
+            2959,
+            1483
+          ],
+          "height_px": 36,
+          "width_px": 94,
+          "foot_xy": [
+            2912.5,
+            1483
+          ],
+          "area_px": 2048,
+          "touches_border": false
+        },
+        {
+          "id": 21,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5273,
+          "box_xyxy": [
+            2494,
+            1492,
+            2535,
+            1537
+          ],
+          "height_px": 46,
+          "width_px": 42,
+          "foot_xy": [
+            2514.5,
+            1537
+          ],
+          "area_px": 1716,
+          "touches_border": false
+        },
+        {
+          "id": 22,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5234,
+          "box_xyxy": [
+            2640,
+            1424,
+            2719,
+            1475
+          ],
+          "height_px": 52,
+          "width_px": 80,
+          "foot_xy": [
+            2679.5,
+            1475
+          ],
+          "area_px": 3636,
+          "touches_border": false
+        }
+      ]
+    },
+    {
+      "source_frame": 134,
+      "frame": 134,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "object",
+          "prompt": "truck",
+          "score": 0.6836,
+          "box_xyxy": [
+            3094,
+            1808,
+            3145,
+            1837
+          ],
+          "height_px": 30,
+          "width_px": 52,
+          "foot_xy": [
+            3119.5,
+            1837
+          ],
+          "area_px": 920,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.6445,
+          "box_xyxy": [
+            3454,
+            1882,
+            3479,
+            1903
+          ],
+          "height_px": 22,
+          "width_px": 26,
+          "foot_xy": [
+            3466.5,
+            1903
+          ],
+          "area_px": 440,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.582,
+          "box_xyxy": [
+            2934,
+            1808,
+            2959,
+            1821
+          ],
+          "height_px": 14,
+          "width_px": 26,
+          "foot_xy": [
+            2946.5,
+            1821
+          ],
+          "area_px": 348,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.5742,
+          "box_xyxy": [
+            3014,
+            1816,
+            3039,
+            1829
+          ],
+          "height_px": 14,
+          "width_px": 26,
+          "foot_xy": [
+            3026.5,
+            1829
+          ],
+          "area_px": 340,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.5547,
+          "box_xyxy": [
+            3014,
+            1972,
+            3025,
+            1993
+          ],
+          "height_px": 22,
+          "width_px": 12,
+          "foot_xy": [
+            3019.5,
+            1993
+          ],
+          "area_px": 240,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.543,
+          "box_xyxy": [
+            2934,
+            1830,
+            2973,
+            1843
+          ],
+          "height_px": 14,
+          "width_px": 40,
+          "foot_xy": [
+            2953.5,
+            1843
+          ],
+          "area_px": 440,
+          "touches_border": false
+        },
+        {
+          "id": 6,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.5195,
+          "box_xyxy": [
+            3320,
+            1912,
+            3345,
+            1933
+          ],
+          "height_px": 22,
+          "width_px": 26,
+          "foot_xy": [
+            3332.5,
+            1933
+          ],
+          "area_px": 440,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.5156,
+          "box_xyxy": [
+            3372,
+            1860,
+            3399,
+            1881
+          ],
+          "height_px": 22,
+          "width_px": 28,
+          "foot_xy": [
+            3385.5,
+            1881
+          ],
+          "area_px": 364,
+          "touches_border": false
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9531,
+          "box_xyxy": [
+            2080,
+            1094,
+            2385,
+            1521
+          ],
+          "height_px": 428,
+          "width_px": 306,
+          "foot_xy": [
+            2232.5,
+            1521
+          ],
+          "area_px": 96756,
+          "touches_border": false
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9492,
+          "box_xyxy": [
+            1706,
+            1066,
+            1985,
+            1455
+          ],
+          "height_px": 390,
+          "width_px": 280,
+          "foot_xy": [
+            1845.5,
+            1455
+          ],
+          "area_px": 76448,
+          "touches_border": false
+        },
+        {
+          "id": 10,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8359,
+          "box_xyxy": [
+            2720,
+            1816,
+            3247,
+            2017
+          ],
+          "height_px": 202,
+          "width_px": 528,
+          "foot_xy": [
+            2983.5,
+            2017
+          ],
+          "area_px": 51840,
+          "touches_border": false
+        },
+        {
+          "id": 11,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8086,
+          "box_xyxy": [
+            3468,
+            1306,
+            3639,
+            1359
+          ],
+          "height_px": 54,
+          "width_px": 172,
+          "foot_xy": [
+            3553.5,
+            1359
+          ],
+          "area_px": 5960,
+          "touches_border": false
+        },
+        {
+          "id": 12,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7852,
+          "box_xyxy": [
+            3280,
+            1274,
+            3385,
+            1305
+          ],
+          "height_px": 32,
+          "width_px": 106,
+          "foot_xy": [
+            3332.5,
+            1305
+          ],
+          "area_px": 2840,
+          "touches_border": false
+        },
+        {
+          "id": 13,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7617,
+          "box_xyxy": [
+            3482,
+            1906,
+            3599,
+            1971
+          ],
+          "height_px": 66,
+          "width_px": 118,
+          "foot_xy": [
+            3540.5,
+            1971
+          ],
+          "area_px": 5220,
+          "touches_border": false
+        },
+        {
+          "id": 14,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7578,
+          "box_xyxy": [
+            3494,
+            1366,
+            3599,
+            1409
+          ],
+          "height_px": 44,
+          "width_px": 106,
+          "foot_xy": [
+            3546.5,
+            1409
+          ],
+          "area_px": 3876,
+          "touches_border": false
+        },
+        {
+          "id": 15,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7578,
+          "box_xyxy": [
+            2946,
+            1372,
+            3053,
+            1417
+          ],
+          "height_px": 46,
+          "width_px": 108,
+          "foot_xy": [
+            2999.5,
+            1417
+          ],
+          "area_px": 3972,
+          "touches_border": false
+        },
+        {
+          "id": 16,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7109,
+          "box_xyxy": [
+            2586,
+            1410,
+            2753,
+            1477
+          ],
+          "height_px": 68,
+          "width_px": 168,
+          "foot_xy": [
+            2669.5,
+            1477
+          ],
+          "area_px": 8540,
+          "touches_border": false
+        },
+        {
+          "id": 17,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6875,
+          "box_xyxy": [
+            3420,
+            1296,
+            3533,
+            1333
+          ],
+          "height_px": 38,
+          "width_px": 114,
+          "foot_xy": [
+            3476.5,
+            1333
+          ],
+          "area_px": 3000,
+          "touches_border": false
+        },
+        {
+          "id": 18,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.6875,
+          "box_xyxy": [
+            2494,
+            1276,
+            2585,
+            1373
+          ],
+          "height_px": 98,
+          "width_px": 92,
+          "foot_xy": [
+            2539.5,
+            1373
+          ],
+          "area_px": 8264,
+          "touches_border": false
+        },
+        {
+          "id": 19,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6758,
+          "box_xyxy": [
+            2346,
+            1268,
+            2477,
+            1327
+          ],
+          "height_px": 60,
+          "width_px": 132,
+          "foot_xy": [
+            2411.5,
+            1327
+          ],
+          "area_px": 6276,
+          "touches_border": false
+        },
+        {
+          "id": 20,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6445,
+          "box_xyxy": [
+            3320,
+            1336,
+            3359,
+            1363
+          ],
+          "height_px": 28,
+          "width_px": 40,
+          "foot_xy": [
+            3339.5,
+            1363
+          ],
+          "area_px": 1104,
+          "touches_border": false
+        },
+        {
+          "id": 21,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5938,
+          "box_xyxy": [
+            3788,
+            1718,
+            3839,
+            1761
+          ],
+          "height_px": 44,
+          "width_px": 52,
+          "foot_xy": [
+            3813.5,
+            1761
+          ],
+          "area_px": 1528,
+          "touches_border": true
+        },
+        {
+          "id": 22,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5742,
+          "box_xyxy": [
+            3586,
+            1786,
+            3649,
+            1821
+          ],
+          "height_px": 36,
+          "width_px": 64,
+          "foot_xy": [
+            3617.5,
+            1821
+          ],
+          "area_px": 1896,
+          "touches_border": false
+        },
+        {
+          "id": 23,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5625,
+          "box_xyxy": [
+            3546,
+            1748,
+            3625,
+            1791
+          ],
+          "height_px": 44,
+          "width_px": 80,
+          "foot_xy": [
+            3585.5,
+            1791
+          ],
+          "area_px": 2544,
+          "touches_border": false
+        },
+        {
+          "id": 24,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5352,
+          "box_xyxy": [
+            2974,
+            1224,
+            3027,
+            1251
+          ],
+          "height_px": 28,
+          "width_px": 54,
+          "foot_xy": [
+            3000.5,
+            1251
+          ],
+          "area_px": 1148,
+          "touches_border": false
+        },
+        {
+          "id": 25,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5352,
+          "box_xyxy": [
+            2734,
+            1214,
+            2973,
+            1245
+          ],
+          "height_px": 32,
+          "width_px": 240,
+          "foot_xy": [
+            2853.5,
+            1245
+          ],
+          "area_px": 5584,
+          "touches_border": false
+        }
+      ]
+    },
+    {
+      "source_frame": 268,
+      "frame": 268,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.6484,
+          "box_xyxy": [
+            2788,
+            1574,
+            2825,
+            1589
+          ],
+          "height_px": 16,
+          "width_px": 38,
+          "foot_xy": [
+            2806.5,
+            1589
+          ],
+          "area_px": 400,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "object",
+          "prompt": "truck",
+          "score": 0.5391,
+          "box_xyxy": [
+            2934,
+            1568,
+            2973,
+            1589
+          ],
+          "height_px": 22,
+          "width_px": 40,
+          "foot_xy": [
+            2953.5,
+            1589
+          ],
+          "area_px": 660,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "object",
+          "prompt": "truck",
+          "score": 0.5195,
+          "box_xyxy": [
+            2974,
+            1252,
+            3025,
+            1289
+          ],
+          "height_px": 38,
+          "width_px": 52,
+          "foot_xy": [
+            2999.5,
+            1289
+          ],
+          "area_px": 1588,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.5117,
+          "box_xyxy": [
+            2866,
+            1576,
+            2893,
+            1589
+          ],
+          "height_px": 14,
+          "width_px": 28,
+          "foot_xy": [
+            2879.5,
+            1589
+          ],
+          "area_px": 360,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9531,
+          "box_xyxy": [
+            2080,
+            998,
+            2347,
+            1379
+          ],
+          "height_px": 382,
+          "width_px": 268,
+          "foot_xy": [
+            2213.5,
+            1379
+          ],
+          "area_px": 81444,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9375,
+          "box_xyxy": [
+            1744,
+            986,
+            1989,
+            1329
+          ],
+          "height_px": 344,
+          "width_px": 246,
+          "foot_xy": [
+            1866.5,
+            1329
+          ],
+          "area_px": 63272,
+          "touches_border": false
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8867,
+          "box_xyxy": [
+            2614,
+            1574,
+            3039,
+            1709
+          ],
+          "height_px": 136,
+          "width_px": 426,
+          "foot_xy": [
+            2826.5,
+            1709
+          ],
+          "area_px": 30356,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.75,
+          "box_xyxy": [
+            3364,
+            1222,
+            3519,
+            1267
+          ],
+          "height_px": 46,
+          "width_px": 156,
+          "foot_xy": [
+            3441.5,
+            1267
+          ],
+          "area_px": 5064,
+          "touches_border": false
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7422,
+          "box_xyxy": [
+            3186,
+            1192,
+            3293,
+            1229
+          ],
+          "height_px": 38,
+          "width_px": 108,
+          "foot_xy": [
+            3239.5,
+            1229
+          ],
+          "area_px": 2900,
+          "touches_border": false
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7109,
+          "box_xyxy": [
+            2870,
+            1268,
+            2959,
+            1303
+          ],
+          "height_px": 36,
+          "width_px": 90,
+          "foot_xy": [
+            2914.5,
+            1303
+          ],
+          "area_px": 2712,
+          "touches_border": false
+        },
+        {
+          "id": 10,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6836,
+          "box_xyxy": [
+            2454,
+            1178,
+            2545,
+            1273
+          ],
+          "height_px": 96,
+          "width_px": 92,
+          "foot_xy": [
+            2499.5,
+            1273
+          ],
+          "area_px": 7380,
+          "touches_border": false
+        },
+        {
+          "id": 11,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6641,
+          "box_xyxy": [
+            3374,
+            1266,
+            3465,
+            1303
+          ],
+          "height_px": 38,
+          "width_px": 92,
+          "foot_xy": [
+            3419.5,
+            1303
+          ],
+          "area_px": 2888,
+          "touches_border": false
+        },
+        {
+          "id": 12,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6562,
+          "box_xyxy": [
+            2534,
+            1298,
+            2687,
+            1345
+          ],
+          "height_px": 48,
+          "width_px": 154,
+          "foot_xy": [
+            2610.5,
+            1345
+          ],
+          "area_px": 5808,
+          "touches_border": false
+        },
+        {
+          "id": 13,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6523,
+          "box_xyxy": [
+            2320,
+            1178,
+            2439,
+            1231
+          ],
+          "height_px": 54,
+          "width_px": 120,
+          "foot_xy": [
+            2379.5,
+            1231
+          ],
+          "area_px": 5236,
+          "touches_border": false
+        },
+        {
+          "id": 14,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6445,
+          "box_xyxy": [
+            3308,
+            1208,
+            3425,
+            1245
+          ],
+          "height_px": 38,
+          "width_px": 118,
+          "foot_xy": [
+            3366.5,
+            1245
+          ],
+          "area_px": 2944,
+          "touches_border": false
+        },
+        {
+          "id": 15,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5938,
+          "box_xyxy": [
+            2692,
+            1246,
+            2785,
+            1289
+          ],
+          "height_px": 44,
+          "width_px": 94,
+          "foot_xy": [
+            2738.5,
+            1289
+          ],
+          "area_px": 3060,
+          "touches_border": false
+        },
+        {
+          "id": 16,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5195,
+          "box_xyxy": [
+            3242,
+            1628,
+            3333,
+            1677
+          ],
+          "height_px": 50,
+          "width_px": 92,
+          "foot_xy": [
+            3287.5,
+            1677
+          ],
+          "area_px": 2360,
+          "touches_border": false
+        },
+        {
+          "id": 17,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5117,
+          "box_xyxy": [
+            3334,
+            1532,
+            3399,
+            1565
+          ],
+          "height_px": 34,
+          "width_px": 66,
+          "foot_xy": [
+            3366.5,
+            1565
+          ],
+          "area_px": 1524,
+          "touches_border": false
+        }
+      ]
+    },
+    {
+      "source_frame": 403,
+      "frame": 403,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.6055,
+          "box_xyxy": [
+            2814,
+            1388,
+            2853,
+            1401
+          ],
+          "height_px": 14,
+          "width_px": 40,
+          "foot_xy": [
+            2833.5,
+            1401
+          ],
+          "area_px": 416,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9414,
+          "box_xyxy": [
+            1774,
+            900,
+            1999,
+            1221
+          ],
+          "height_px": 322,
+          "width_px": 226,
+          "foot_xy": [
+            1886.5,
+            1221
+          ],
+          "area_px": 53880,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9375,
+          "box_xyxy": [
+            2080,
+            916,
+            2319,
+            1253
+          ],
+          "height_px": 338,
+          "width_px": 240,
+          "foot_xy": [
+            2199.5,
+            1253
+          ],
+          "area_px": 64248,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8477,
+          "box_xyxy": [
+            2534,
+            1388,
+            2893,
+            1477
+          ],
+          "height_px": 90,
+          "width_px": 360,
+          "foot_xy": [
+            2713.5,
+            1477
+          ],
+          "area_px": 19804,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7344,
+          "box_xyxy": [
+            3108,
+            1124,
+            3213,
+            1153
+          ],
+          "height_px": 30,
+          "width_px": 106,
+          "foot_xy": [
+            3160.5,
+            1153
+          ],
+          "area_px": 2576,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.7227,
+          "box_xyxy": [
+            2426,
+            1096,
+            2505,
+            1185
+          ],
+          "height_px": 90,
+          "width_px": 80,
+          "foot_xy": [
+            2465.5,
+            1185
+          ],
+          "area_px": 5488,
+          "touches_border": false
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6914,
+          "box_xyxy": [
+            2814,
+            1170,
+            2893,
+            1207
+          ],
+          "height_px": 38,
+          "width_px": 80,
+          "foot_xy": [
+            2853.5,
+            1207
+          ],
+          "area_px": 2272,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6641,
+          "box_xyxy": [
+            2494,
+            1198,
+            2635,
+            1237
+          ],
+          "height_px": 40,
+          "width_px": 142,
+          "foot_xy": [
+            2564.5,
+            1237
+          ],
+          "area_px": 3936,
+          "touches_border": false
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6641,
+          "box_xyxy": [
+            2294,
+            1102,
+            2415,
+            1147
+          ],
+          "height_px": 46,
+          "width_px": 122,
+          "foot_xy": [
+            2354.5,
+            1147
+          ],
+          "area_px": 4628,
+          "touches_border": false
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6289,
+          "box_xyxy": [
+            3266,
+            1170,
+            3359,
+            1207
+          ],
+          "height_px": 38,
+          "width_px": 94,
+          "foot_xy": [
+            3312.5,
+            1207
+          ],
+          "area_px": 3116,
+          "touches_border": false
+        },
+        {
+          "id": 10,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.625,
+          "box_xyxy": [
+            3294,
+            1140,
+            3413,
+            1177
+          ],
+          "height_px": 38,
+          "width_px": 120,
+          "foot_xy": [
+            3353.5,
+            1177
+          ],
+          "area_px": 3056,
+          "touches_border": false
+        },
+        {
+          "id": 11,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5547,
+          "box_xyxy": [
+            2640,
+            1156,
+            2727,
+            1191
+          ],
+          "height_px": 36,
+          "width_px": 88,
+          "foot_xy": [
+            2683.5,
+            1191
+          ],
+          "area_px": 2356,
+          "touches_border": false
+        },
+        {
+          "id": 12,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5391,
+          "box_xyxy": [
+            2906,
+            1162,
+            2945,
+            1191
+          ],
+          "height_px": 30,
+          "width_px": 40,
+          "foot_xy": [
+            2925.5,
+            1191
+          ],
+          "area_px": 1164,
+          "touches_border": false
+        },
+        {
+          "id": 13,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5273,
+          "box_xyxy": [
+            2866,
+            1096,
+            2919,
+            1117
+          ],
+          "height_px": 22,
+          "width_px": 54,
+          "foot_xy": [
+            2892.5,
+            1117
+          ],
+          "area_px": 1148,
+          "touches_border": false
+        }
+      ]
+    },
+    {
+      "source_frame": 537,
+      "frame": 537,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "object",
+          "prompt": "car",
+          "score": 0.543,
+          "box_xyxy": [
+            3678,
+            1598,
+            3719,
+            1619
+          ],
+          "height_px": 22,
+          "width_px": 42,
+          "foot_xy": [
+            3698.5,
+            1619
+          ],
+          "area_px": 724,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9414,
+          "box_xyxy": [
+            1800,
+            824,
+            2013,
+            1117
+          ],
+          "height_px": 294,
+          "width_px": 214,
+          "foot_xy": [
+            1906.5,
+            1117
+          ],
+          "area_px": 44592,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "cooling tower",
+          "score": 0.9297,
+          "box_xyxy": [
+            2080,
+            826,
+            2299,
+            1131
+          ],
+          "height_px": 306,
+          "width_px": 220,
+          "foot_xy": [
+            2189.5,
+            1131
+          ],
+          "area_px": 52176,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8125,
+          "box_xyxy": [
+            2480,
+            1224,
+            2785,
+            1289
+          ],
+          "height_px": 66,
+          "width_px": 306,
+          "foot_xy": [
+            2632.5,
+            1289
+          ],
+          "area_px": 13092,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7344,
+          "box_xyxy": [
+            3054,
+            1042,
+            3145,
+            1063
+          ],
+          "height_px": 22,
+          "width_px": 92,
+          "foot_xy": [
+            3099.5,
+            1063
+          ],
+          "area_px": 2000,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6641,
+          "box_xyxy": [
+            3654,
+            1380,
+            3745,
+            1417
+          ],
+          "height_px": 38,
+          "width_px": 92,
+          "foot_xy": [
+            3699.5,
+            1417
+          ],
+          "area_px": 2840,
+          "touches_border": false
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6523,
+          "box_xyxy": [
+            2412,
+            1006,
+            2479,
+            1085
+          ],
+          "height_px": 80,
+          "width_px": 68,
+          "foot_xy": [
+            2445.5,
+            1085
+          ],
+          "area_px": 4664,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6094,
+          "box_xyxy": [
+            3174,
+            1072,
+            3265,
+            1109
+          ],
+          "height_px": 38,
+          "width_px": 92,
+          "foot_xy": [
+            3219.5,
+            1109
+          ],
+          "area_px": 2912,
+          "touches_border": false
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6055,
+          "box_xyxy": [
+            2748,
+            1072,
+            2839,
+            1101
+          ],
+          "height_px": 30,
+          "width_px": 92,
+          "foot_xy": [
+            2793.5,
+            1101
+          ],
+          "area_px": 2296,
+          "touches_border": false
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5664,
+          "box_xyxy": [
+            2474,
+            998,
+            2545,
+            1087
+          ],
+          "height_px": 90,
+          "width_px": 72,
+          "foot_xy": [
+            2509.5,
+            1087
+          ],
+          "area_px": 5076,
+          "touches_border": false
+        },
+        {
+          "id": 10,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5547,
+          "box_xyxy": [
+            1414,
+            1036,
+            1465,
+            1073
+          ],
+          "height_px": 38,
+          "width_px": 52,
+          "foot_xy": [
+            1439.5,
+            1073
+          ],
+          "area_px": 1592,
+          "touches_border": false
+        },
+        {
+          "id": 11,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5391,
+          "box_xyxy": [
+            2480,
+            1088,
+            2639,
+            1123
+          ],
+          "height_px": 36,
+          "width_px": 160,
+          "foot_xy": [
+            2559.5,
+            1123
+          ],
+          "area_px": 3760,
+          "touches_border": false
+        },
+        {
+          "id": 12,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5352,
+          "box_xyxy": [
+            3706,
+            1582,
+            3785,
+            1619
+          ],
+          "height_px": 38,
+          "width_px": 80,
+          "foot_xy": [
+            3745.5,
+            1619
+          ],
+          "area_px": 2312,
+          "touches_border": false
+        },
+        {
+          "id": 13,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5078,
+          "box_xyxy": [
+            2614,
+            1058,
+            2693,
+            1093
+          ],
+          "height_px": 36,
+          "width_px": 80,
+          "foot_xy": [
+            2653.5,
+            1093
+          ],
+          "area_px": 2132,
+          "touches_border": false
+        }
+      ]
+    }
+  ]
+}

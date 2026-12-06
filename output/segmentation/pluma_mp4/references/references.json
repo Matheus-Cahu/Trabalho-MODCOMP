@@ -1,0 +1,958 @@
+{
+  "video": "pluma.mp4",
+  "width": 720,
+  "height": 1292,
+  "stride": 1,
+  "frames": [
+    {
+      "source_frame": 0,
+      "frame": 0,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7734,
+          "box_xyxy": [
+            87,
+            973,
+            676,
+            1165
+          ],
+          "height_px": 193,
+          "width_px": 590,
+          "foot_xy": [
+            381.5,
+            1165
+          ],
+          "area_px": 64467,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7148,
+          "box_xyxy": [
+            17,
+            807,
+            241,
+            921
+          ],
+          "height_px": 115,
+          "width_px": 225,
+          "foot_xy": [
+            129.0,
+            921
+          ],
+          "area_px": 18441,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6523,
+          "box_xyxy": [
+            0,
+            1202,
+            283,
+            1291
+          ],
+          "height_px": 90,
+          "width_px": 284,
+          "foot_xy": [
+            141.5,
+            1291
+          ],
+          "area_px": 18836,
+          "touches_border": true
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6133,
+          "box_xyxy": [
+            0,
+            811,
+            77,
+            919
+          ],
+          "height_px": 109,
+          "width_px": 78,
+          "foot_xy": [
+            38.5,
+            919
+          ],
+          "area_px": 4789,
+          "touches_border": true
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5938,
+          "box_xyxy": [
+            76,
+            1101,
+            575,
+            1237
+          ],
+          "height_px": 137,
+          "width_px": 500,
+          "foot_xy": [
+            325.5,
+            1237
+          ],
+          "area_px": 35395,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5742,
+          "box_xyxy": [
+            0,
+            700,
+            97,
+            722
+          ],
+          "height_px": 23,
+          "width_px": 98,
+          "foot_xy": [
+            48.5,
+            722
+          ],
+          "area_px": 1695,
+          "touches_border": true
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5703,
+          "box_xyxy": [
+            172,
+            716,
+            258,
+            770
+          ],
+          "height_px": 55,
+          "width_px": 87,
+          "foot_xy": [
+            215.0,
+            770
+          ],
+          "area_px": 3726,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.543,
+          "box_xyxy": [
+            583,
+            960,
+            719,
+            1012
+          ],
+          "height_px": 53,
+          "width_px": 137,
+          "foot_xy": [
+            651.0,
+            1012
+          ],
+          "area_px": 5598,
+          "touches_border": true
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.543,
+          "box_xyxy": [
+            350,
+            700,
+            482,
+            743
+          ],
+          "height_px": 44,
+          "width_px": 133,
+          "foot_xy": [
+            416.0,
+            743
+          ],
+          "area_px": 3978,
+          "touches_border": false
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "chimney",
+          "score": 0.5273,
+          "box_xyxy": [
+            138,
+            695,
+            144,
+            726
+          ],
+          "height_px": 32,
+          "width_px": 7,
+          "foot_xy": [
+            141.0,
+            726
+          ],
+          "area_px": 210,
+          "touches_border": false
+        }
+      ]
+    },
+    {
+      "source_frame": 121,
+      "frame": 121,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8242,
+          "box_xyxy": [
+            0,
+            859,
+            184,
+            971
+          ],
+          "height_px": 113,
+          "width_px": 185,
+          "foot_xy": [
+            92.0,
+            971
+          ],
+          "area_px": 16775,
+          "touches_border": true
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8086,
+          "box_xyxy": [
+            41,
+            1018,
+            628,
+            1217
+          ],
+          "height_px": 200,
+          "width_px": 588,
+          "foot_xy": [
+            334.5,
+            1217
+          ],
+          "area_px": 66174,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.75,
+          "box_xyxy": [
+            114,
+            767,
+            204,
+            820
+          ],
+          "height_px": 54,
+          "width_px": 91,
+          "foot_xy": [
+            159.0,
+            820
+          ],
+          "area_px": 3817,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7148,
+          "box_xyxy": [
+            37,
+            1136,
+            532,
+            1289
+          ],
+          "height_px": 154,
+          "width_px": 496,
+          "foot_xy": [
+            284.5,
+            1289
+          ],
+          "area_px": 36901,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6992,
+          "box_xyxy": [
+            201,
+            821,
+            259,
+            937
+          ],
+          "height_px": 117,
+          "width_px": 59,
+          "foot_xy": [
+            230.0,
+            937
+          ],
+          "area_px": 3011,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6523,
+          "box_xyxy": [
+            648,
+            1180,
+            719,
+            1291
+          ],
+          "height_px": 112,
+          "width_px": 72,
+          "foot_xy": [
+            683.5,
+            1291
+          ],
+          "area_px": 5088,
+          "touches_border": true
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6523,
+          "box_xyxy": [
+            288,
+            740,
+            426,
+            784
+          ],
+          "height_px": 45,
+          "width_px": 139,
+          "foot_xy": [
+            357.0,
+            784
+          ],
+          "area_px": 4089,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6289,
+          "box_xyxy": [
+            537,
+            988,
+            719,
+            1171
+          ],
+          "height_px": 184,
+          "width_px": 183,
+          "foot_xy": [
+            628.0,
+            1171
+          ],
+          "area_px": 17781,
+          "touches_border": true
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6016,
+          "box_xyxy": [
+            0,
+            758,
+            39,
+            780
+          ],
+          "height_px": 23,
+          "width_px": 40,
+          "foot_xy": [
+            19.5,
+            780
+          ],
+          "area_px": 853,
+          "touches_border": true
+        },
+        {
+          "id": 9,
+          "kind": "structure",
+          "prompt": "chimney",
+          "score": 0.5312,
+          "box_xyxy": [
+            336,
+            971,
+            465,
+            1066
+          ],
+          "height_px": 96,
+          "width_px": 130,
+          "foot_xy": [
+            400.5,
+            1066
+          ],
+          "area_px": 8054,
+          "touches_border": false
+        },
+        {
+          "id": 10,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5234,
+          "box_xyxy": [
+            0,
+            1265,
+            206,
+            1291
+          ],
+          "height_px": 27,
+          "width_px": 207,
+          "foot_xy": [
+            103.0,
+            1291
+          ],
+          "area_px": 3492,
+          "touches_border": true
+        }
+      ]
+    },
+    {
+      "source_frame": 242,
+      "frame": 242,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8477,
+          "box_xyxy": [
+            0,
+            893,
+            136,
+            1008
+          ],
+          "height_px": 116,
+          "width_px": 137,
+          "foot_xy": [
+            68.0,
+            1008
+          ],
+          "area_px": 13286,
+          "touches_border": true
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7969,
+          "box_xyxy": [
+            8,
+            1053,
+            598,
+            1256
+          ],
+          "height_px": 204,
+          "width_px": 591,
+          "foot_xy": [
+            303.0,
+            1256
+          ],
+          "area_px": 67443,
+          "touches_border": false
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6953,
+          "box_xyxy": [
+            170,
+            857,
+            231,
+            971
+          ],
+          "height_px": 115,
+          "width_px": 62,
+          "foot_xy": [
+            200.5,
+            971
+          ],
+          "area_px": 3121,
+          "touches_border": false
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6641,
+          "box_xyxy": [
+            85,
+            799,
+            178,
+            851
+          ],
+          "height_px": 53,
+          "width_px": 94,
+          "foot_xy": [
+            131.5,
+            851
+          ],
+          "area_px": 4028,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6289,
+          "box_xyxy": [
+            276,
+            776,
+            396,
+            820
+          ],
+          "height_px": 45,
+          "width_px": 121,
+          "foot_xy": [
+            336.0,
+            820
+          ],
+          "area_px": 3479,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6289,
+          "box_xyxy": [
+            14,
+            1171,
+            503,
+            1291
+          ],
+          "height_px": 121,
+          "width_px": 490,
+          "foot_xy": [
+            258.5,
+            1291
+          ],
+          "area_px": 31991,
+          "touches_border": true
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5508,
+          "box_xyxy": [
+            508,
+            1016,
+            719,
+            1074
+          ],
+          "height_px": 59,
+          "width_px": 212,
+          "foot_xy": [
+            613.5,
+            1074
+          ],
+          "area_px": 7232,
+          "touches_border": true
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5234,
+          "box_xyxy": [
+            628,
+            1169,
+            719,
+            1291
+          ],
+          "height_px": 123,
+          "width_px": 92,
+          "foot_xy": [
+            673.5,
+            1291
+          ],
+          "area_px": 6139,
+          "touches_border": true
+        }
+      ]
+    },
+    {
+      "source_frame": 362,
+      "frame": 362,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7656,
+          "box_xyxy": [
+            134,
+            1081,
+            476,
+            1214
+          ],
+          "height_px": 134,
+          "width_px": 343,
+          "foot_xy": [
+            305.0,
+            1214
+          ],
+          "area_px": 33460,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7344,
+          "box_xyxy": [
+            413,
+            1122,
+            719,
+            1285
+          ],
+          "height_px": 164,
+          "width_px": 307,
+          "foot_xy": [
+            566.0,
+            1285
+          ],
+          "area_px": 42065,
+          "touches_border": true
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7305,
+          "box_xyxy": [
+            493,
+            1018,
+            719,
+            1125
+          ],
+          "height_px": 108,
+          "width_px": 227,
+          "foot_xy": [
+            606.0,
+            1125
+          ],
+          "area_px": 14370,
+          "touches_border": true
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6602,
+          "box_xyxy": [
+            396,
+            1020,
+            561,
+            1107
+          ],
+          "height_px": 88,
+          "width_px": 166,
+          "foot_xy": [
+            478.5,
+            1107
+          ],
+          "area_px": 7761,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6055,
+          "box_xyxy": [
+            0,
+            1215,
+            429,
+            1291
+          ],
+          "height_px": 77,
+          "width_px": 430,
+          "foot_xy": [
+            214.5,
+            1291
+          ],
+          "area_px": 22094,
+          "touches_border": true
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5859,
+          "box_xyxy": [
+            646,
+            1013,
+            719,
+            1117
+          ],
+          "height_px": 105,
+          "width_px": 74,
+          "foot_xy": [
+            682.5,
+            1117
+          ],
+          "area_px": 6141,
+          "touches_border": true
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5625,
+          "box_xyxy": [
+            285,
+            1009,
+            412,
+            1045
+          ],
+          "height_px": 37,
+          "width_px": 128,
+          "foot_xy": [
+            348.5,
+            1045
+          ],
+          "area_px": 2742,
+          "touches_border": false
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5312,
+          "box_xyxy": [
+            552,
+            899,
+            719,
+            928
+          ],
+          "height_px": 30,
+          "width_px": 168,
+          "foot_xy": [
+            635.5,
+            928
+          ],
+          "area_px": 3195,
+          "touches_border": true
+        },
+        {
+          "id": 8,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5117,
+          "box_xyxy": [
+            0,
+            1071,
+            164,
+            1223
+          ],
+          "height_px": 153,
+          "width_px": 165,
+          "foot_xy": [
+            82.0,
+            1223
+          ],
+          "area_px": 16897,
+          "touches_border": true
+        }
+      ]
+    },
+    {
+      "source_frame": 483,
+      "frame": 483,
+      "objects": [
+        {
+          "id": 0,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.8164,
+          "box_xyxy": [
+            170,
+            915,
+            259,
+            971
+          ],
+          "height_px": 57,
+          "width_px": 90,
+          "foot_xy": [
+            214.5,
+            971
+          ],
+          "area_px": 3721,
+          "touches_border": false
+        },
+        {
+          "id": 1,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.793,
+          "box_xyxy": [
+            96,
+            1176,
+            692,
+            1291
+          ],
+          "height_px": 116,
+          "width_px": 597,
+          "foot_xy": [
+            394.0,
+            1291
+          ],
+          "area_px": 52042,
+          "touches_border": true
+        },
+        {
+          "id": 2,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.7422,
+          "box_xyxy": [
+            0,
+            1019,
+            85,
+            1133
+          ],
+          "height_px": 115,
+          "width_px": 86,
+          "foot_xy": [
+            42.5,
+            1133
+          ],
+          "area_px": 7387,
+          "touches_border": true
+        },
+        {
+          "id": 3,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6953,
+          "box_xyxy": [
+            256,
+            892,
+            481,
+            1089
+          ],
+          "height_px": 198,
+          "width_px": 226,
+          "foot_xy": [
+            368.5,
+            1089
+          ],
+          "area_px": 6665,
+          "touches_border": false
+        },
+        {
+          "id": 4,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6758,
+          "box_xyxy": [
+            67,
+            1010,
+            224,
+            1124
+          ],
+          "height_px": 115,
+          "width_px": 158,
+          "foot_xy": [
+            145.5,
+            1124
+          ],
+          "area_px": 14470,
+          "touches_border": false
+        },
+        {
+          "id": 5,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.625,
+          "box_xyxy": [
+            0,
+            1134,
+            233,
+            1291
+          ],
+          "height_px": 158,
+          "width_px": 234,
+          "foot_xy": [
+            116.5,
+            1291
+          ],
+          "area_px": 24587,
+          "touches_border": true
+        },
+        {
+          "id": 6,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.6016,
+          "box_xyxy": [
+            0,
+            1010,
+            224,
+            1129
+          ],
+          "height_px": 120,
+          "width_px": 225,
+          "foot_xy": [
+            112.0,
+            1129
+          ],
+          "area_px": 22741,
+          "touches_border": true
+        },
+        {
+          "id": 7,
+          "kind": "structure",
+          "prompt": "building",
+          "score": 0.5117,
+          "box_xyxy": [
+            0,
+            906,
+            95,
+            928
+          ],
+          "height_px": 23,
+          "width_px": 96,
+          "foot_xy": [
+            47.5,
+            928
+          ],
+          "area_px": 1816,
+          "touches_border": true
+        }
+      ]
+    }
+  ]
+}

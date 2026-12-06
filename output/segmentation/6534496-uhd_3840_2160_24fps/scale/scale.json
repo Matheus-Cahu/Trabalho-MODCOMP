@@ -1,0 +1,388 @@
+{
+  "source": "6534496-uhd_3840_2160_24fps.mp4",
+  "width": 3840,
+  "height": 2160,
+  "focal_fallback": {
+    "focal_35mm": 26.0,
+    "source": "padrão (celular)",
+    "focal_px": 2647.3578193732264
+  },
+  "scale_m_per_px": 0.31413612565445026,
+  "plume_distance_m": 831.6307285989193,
+  "plume_distance_min_m": 831.6307285989193,
+  "method": "plume-object (altura visível)",
+  "frames_with_scale": 5,
+  "frames": [
+    {
+      "label": "quadro 0",
+      "camera": null,
+      "plume_foot_xy": [
+        2391.2820512820513,
+        1251.0
+      ],
+      "focal_px_used": 2647.3578193732264,
+      "plume_object": {
+        "id": 1,
+        "prompt": "cooling tower",
+        "box_xyxy": [
+          2080,
+          1222,
+          2435,
+          1717
+        ],
+        "gap_to_plume_px": 4.0,
+        "height_m": [
+          120.0,
+          90.0,
+          170.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": true,
+        "scale_m_per_px": 0.24193548387096775,
+        "distance_m": 640.4897950096516,
+        "distance_m_ci90": [
+          480.3673462572387,
+          907.3605429303396
+        ]
+      },
+      "plume_distance_min_m": 640.4897950096516,
+      "method": "plume-object (altura visível)",
+      "scale_m_per_px": 0.24193548387096775,
+      "scale_m_per_px_ci90": [
+        0.1814516129032258,
+        0.34274193548387094
+      ],
+      "plume_distance_m": 640.4897950096516,
+      "plume_distance_m_ci90": [
+        480.3673462572387,
+        907.3605429303396
+      ],
+      "note": "escala da construção confirmada como fonte da pluma (mesma distância)."
+    },
+    {
+      "label": "quadro 134",
+      "objects_fit": {
+        "camera_height_m": 24.33048998647412,
+        "horizon_y": 1590.2217737830333,
+        "camera_height_m_ci90": [
+          13.746911032959662,
+          54.67744982420358
+        ],
+        "n_objects": 8,
+        "n_inliers": 8
+      },
+      "camera": {
+        "source": "objetos",
+        "horizon_y": 1590.2217737830333,
+        "camera_height_m": 24.33048998647412,
+        "focal_px": 2647.3578193732264,
+        "camera_height_m_ci90": [
+          13.746911032959662,
+          54.67744982420358
+        ],
+        "focal_px_ci90": [
+          2286.212859820961,
+          3005.4535211945195
+        ],
+        "check_car_height_median_m": 1.4759921912667644
+      },
+      "objects": [
+        {
+          "id": 0,
+          "prompt": "truck",
+          "height_px": 30,
+          "foot_y": 1837,
+          "box_xyxy": [
+            3094,
+            1808,
+            3145,
+            1837
+          ],
+          "distance_m": 261.0097086046961,
+          "implied_height_m": 2.957775938272953
+        },
+        {
+          "id": 1,
+          "prompt": "car",
+          "height_px": 22,
+          "foot_y": 1903,
+          "box_xyxy": [
+            3454,
+            1882,
+            3479,
+            1903
+          ],
+          "distance_m": 205.93349381741663,
+          "implied_height_m": 1.7113428456209938
+        },
+        {
+          "id": 2,
+          "prompt": "car",
+          "height_px": 14,
+          "foot_y": 1821,
+          "box_xyxy": [
+            2934,
+            1808,
+            2959,
+            1821
+          ],
+          "distance_m": 279.1056763488494,
+          "implied_height_m": 1.4759921912667644
+        },
+        {
+          "id": 3,
+          "prompt": "car",
+          "height_px": 14,
+          "foot_y": 1829,
+          "box_xyxy": [
+            3014,
+            1816,
+            3039,
+            1829
+          ],
+          "distance_m": 269.75454979863406,
+          "implied_height_m": 1.4265407076988916
+        },
+        {
+          "id": 4,
+          "prompt": "car",
+          "height_px": 22,
+          "foot_y": 1993,
+          "box_xyxy": [
+            3014,
+            1972,
+            3025,
+            1993
+          ],
+          "distance_m": 159.91806091369338,
+          "implied_height_m": 1.3289466631051041
+        },
+        {
+          "id": 5,
+          "prompt": "car",
+          "height_px": 14,
+          "foot_y": 1843,
+          "box_xyxy": [
+            2934,
+            1830,
+            2973,
+            1843
+          ],
+          "distance_m": 254.8143243144211,
+          "implied_height_m": 1.347532439436726
+        },
+        {
+          "id": 6,
+          "prompt": "car",
+          "height_px": 22,
+          "foot_y": 1933,
+          "box_xyxy": [
+            3320,
+            1912,
+            3345,
+            1933
+          ],
+          "distance_m": 187.91016461501846,
+          "implied_height_m": 1.5615658719338343
+        },
+        {
+          "id": 7,
+          "prompt": "car",
+          "height_px": 22,
+          "foot_y": 1881,
+          "box_xyxy": [
+            3372,
+            1860,
+            3399,
+            1881
+          ],
+          "distance_m": 221.51422323765414,
+          "implied_height_m": 1.8408213939066873
+        }
+      ],
+      "plume_foot_xy": [
+        2292.163636363636,
+        1154.0
+      ],
+      "focal_px_used": 2647.3578193732264,
+      "plume_object": {
+        "id": 8,
+        "prompt": "cooling tower",
+        "box_xyxy": [
+          2080,
+          1094,
+          2385,
+          1521
+        ],
+        "gap_to_plume_px": 1.0,
+        "height_m": [
+          120.0,
+          90.0,
+          170.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": true,
+        "ground_y": 1716.4199626980972,
+        "visible_bottom_y": 1521,
+        "base_hidden": true,
+        "scale_m_per_px": 0.19279587286985142,
+        "distance_m": 510.39966158488767,
+        "distance_m_ci90": [
+          354.6242467843427,
+          924.7873448939561
+        ]
+      },
+      "plume_distance_min_m": 510.39966158488767,
+      "method": "plume-object",
+      "scale_m_per_px": 0.19279587286985142,
+      "scale_m_per_px_ci90": [
+        0.13724512637079306,
+        0.35171053527737567
+      ],
+      "plume_distance_m": 510.39966158488767,
+      "plume_distance_m_ci90": [
+        354.6242467843427,
+        924.7873448939561
+      ],
+      "note": "escala da construção confirmada como fonte da pluma (mesma distância)."
+    },
+    {
+      "label": "quadro 268",
+      "camera": null,
+      "plume_foot_xy": [
+        2081.481818181818,
+        1043.0
+      ],
+      "focal_px_used": 2647.3578193732264,
+      "plume_object": {
+        "id": 4,
+        "prompt": "cooling tower",
+        "box_xyxy": [
+          2080,
+          998,
+          2347,
+          1379
+        ],
+        "gap_to_plume_px": 1.0,
+        "height_m": [
+          120.0,
+          90.0,
+          170.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": true,
+        "scale_m_per_px": 0.31413612565445026,
+        "distance_m": 831.6307285989193,
+        "distance_m_ci90": [
+          623.7230464491895,
+          1178.1435321818024
+        ]
+      },
+      "plume_distance_min_m": 831.6307285989193,
+      "method": "plume-object (altura visível)",
+      "scale_m_per_px": 0.31413612565445026,
+      "scale_m_per_px_ci90": [
+        0.2356020942408377,
+        0.44502617801047123
+      ],
+      "plume_distance_m": 831.6307285989193,
+      "plume_distance_m_ci90": [
+        623.7230464491895,
+        1178.1435321818024
+      ],
+      "note": "escala da construção confirmada como fonte da pluma (mesma distância)."
+    },
+    {
+      "label": "quadro 403",
+      "camera": null,
+      "plume_foot_xy": [
+        2079.3274336283184,
+        971.0
+      ],
+      "focal_px_used": 2647.3578193732264,
+      "plume_object": {
+        "id": 2,
+        "prompt": "cooling tower",
+        "box_xyxy": [
+          2080,
+          916,
+          2319,
+          1253
+        ],
+        "gap_to_plume_px": 1.4142135623730951,
+        "height_m": [
+          120.0,
+          90.0,
+          170.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": true,
+        "scale_m_per_px": 0.35502958579881655,
+        "distance_m": 939.8903500733347,
+        "distance_m_ci90": [
+          704.9177625550012,
+          1331.5113292705578
+        ]
+      },
+      "plume_distance_min_m": 939.8903500733347,
+      "method": "plume-object (altura visível)",
+      "scale_m_per_px": 0.35502958579881655,
+      "scale_m_per_px_ci90": [
+        0.26627218934911245,
+        0.5029585798816568
+      ],
+      "plume_distance_m": 939.8903500733347,
+      "plume_distance_m_ci90": [
+        704.9177625550012,
+        1331.5113292705578
+      ],
+      "note": "escala da construção confirmada como fonte da pluma (mesma distância)."
+    },
+    {
+      "label": "quadro 537",
+      "camera": null,
+      "plume_foot_xy": [
+        2071.0,
+        867.0
+      ],
+      "focal_px_used": 2647.3578193732264,
+      "plume_object": {
+        "id": 2,
+        "prompt": "cooling tower",
+        "box_xyxy": [
+          2080,
+          826,
+          2299,
+          1131
+        ],
+        "gap_to_plume_px": 0.0,
+        "height_m": [
+          120.0,
+          90.0,
+          170.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": true,
+        "scale_m_per_px": 0.39215686274509803,
+        "distance_m": 1038.1795370091083,
+        "distance_m_ci90": [
+          778.6346527568313,
+          1470.754344096237
+        ]
+      },
+      "plume_distance_min_m": 1038.1795370091083,
+      "method": "plume-object (altura visível)",
+      "scale_m_per_px": 0.39215686274509803,
+      "scale_m_per_px_ci90": [
+        0.29411764705882354,
+        0.5555555555555556
+      ],
+      "plume_distance_m": 1038.1795370091083,
+      "plume_distance_m_ci90": [
+        778.6346527568313,
+        1470.754344096237
+      ],
+      "note": "escala da construção confirmada como fonte da pluma (mesma distância)."
+    }
+  ]
+}

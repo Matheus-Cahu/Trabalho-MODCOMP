@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# pesos do SAM 3 (3,3 GB, acima do limite do GitHub); o segment.py baixa facebook/sam3 do Hugging Face
+sam3.pt

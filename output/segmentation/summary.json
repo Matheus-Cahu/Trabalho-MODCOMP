@@ -1,0 +1,28 @@
+[
+  {
+    "type": "image",
+    "image": "pluma.jpeg",
+    "width": 1200,
+    "height": 1600,
+    "num_instances": 2,
+    "plume_area_px": 311841,
+    "plume_area_pct": 16.24171875
+  },
+  {
+    "type": "video",
+    "video": "pluma.mp4",
+    "width": 720,
+    "height": 1292,
+    "source_fps": 29.624027834072802,
+    "stride": 1,
+    "output_fps": 29.624027834072802,
+    "num_frames": 484,
+    "prompts": [
+      "smoke plume"
+    ],
+    "num_tracks": 4,
+    "frames_with_plume": 479,
+    "plume_area_pct_mean": 24.808589341202623,
+    "plume_area_pct_max": 45.43795149638803
+  }
+]

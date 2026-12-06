@@ -1,0 +1,45 @@
+{
+  "image": "pluma.jpeg",
+  "analysis_size": [
+    960,
+    1280
+  ],
+  "plume_area_px": 199614,
+  "valid_px": 199614,
+  "smoke_color_mode": "auto",
+  "smoke_color_rgb": [
+    29,
+    47,
+    62
+  ],
+  "plume_mean_rgb": [
+    105,
+    123,
+    138
+  ],
+  "background_mean_rgb": [
+    192,
+    215,
+    230
+  ],
+  "smoke_tone": "escura",
+  "weber_contrast": -0.7079,
+  "delta_e_mean": 38.883,
+  "delta_e_of_means": 33.894,
+  "opacity_mean": 0.7351,
+  "opacity_median": 0.7975,
+  "opacity_p10": 0.3704,
+  "opacity_p90": 0.9804,
+  "opacity_std": 0.2383,
+  "optical_depth_mean": 1.8722,
+  "optical_depth_integrated": 373723.4,
+  "ringelmann": 3.68,
+  "density_class": "densa",
+  "opacity_histogram_20pct": [
+    0.045,
+    0.0656,
+    0.1152,
+    0.2801,
+    0.494
+  ]
+}

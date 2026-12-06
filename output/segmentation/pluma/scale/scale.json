@@ -1,0 +1,246 @@
+{
+  "source": "pluma.jpeg",
+  "width": 1200,
+  "height": 1600,
+  "focal_fallback": {
+    "focal_35mm": 26.0,
+    "source": "padrão (celular)",
+    "focal_px": 1201.7564132193204
+  },
+  "label": "imagem",
+  "lanes": {
+    "horizon_y": 763.6403854520837,
+    "vanishing_point": [
+      345.59806014680004,
+      763.6403854520837
+    ],
+    "camera_height_m": 1.6623808291877316,
+    "focal_px": 1182.4267662572627,
+    "lane_lines": 4,
+    "lane_spacing_multiples": [
+      1.27,
+      1.14,
+      1.0
+    ],
+    "dashes_used": 5,
+    "vp_lines": 5,
+    "dash_periods_m": [
+      16.0,
+      14.1,
+      52.8,
+      14.5
+    ],
+    "camera_height_m_ci90": [
+      1.5338046099721656,
+      1.7172461043847
+    ],
+    "focal_px_ci90": [
+      1116.6282423103953,
+      1313.368027853117
+    ],
+    "focal_35mm_equiv": 25.58180308797588
+  },
+  "objects_fit": {
+    "camera_height_m": 2.215882346214269,
+    "horizon_y": 759.8576477584778,
+    "camera_height_m_ci90": [
+      1.1489817211252593,
+      6.976814140522512
+    ],
+    "n_objects": 10,
+    "n_inliers": 10
+  },
+  "camera": {
+    "source": "faixas",
+    "horizon_y": 763.6403854520837,
+    "camera_height_m": 1.6623808291877316,
+    "focal_px": 1182.4267662572627,
+    "camera_height_m_ci90": [
+      1.5338046099721656,
+      1.7172461043847
+    ],
+    "focal_px_ci90": [
+      1116.6282423103953,
+      1313.368027853117
+    ],
+    "check_car_height_median_m": 1.4614465598458062
+  },
+  "objects": [
+    {
+      "id": 0,
+      "prompt": "truck",
+      "height_px": 133,
+      "foot_y": 827,
+      "box_xyxy": [
+        412,
+        695,
+        528,
+        827
+      ],
+      "distance_m": 31.023603949768038,
+      "implied_height_m": 3.4895516940804923
+    },
+    {
+      "id": 1,
+      "prompt": "car",
+      "height_px": 44,
+      "foot_y": 843,
+      "box_xyxy": [
+        942,
+        800,
+        1041,
+        843
+      ],
+      "distance_m": 24.768814709371938,
+      "implied_height_m": 0.92168739605075
+    },
+    {
+      "id": 2,
+      "prompt": "car",
+      "height_px": 31,
+      "foot_y": 819,
+      "box_xyxy": [
+        758,
+        789,
+        824,
+        819
+      ],
+      "distance_m": 35.50681492630628,
+      "implied_height_m": 0.9308917001258163
+    },
+    {
+      "id": 3,
+      "prompt": "car",
+      "height_px": 22,
+      "foot_y": 782,
+      "box_xyxy": [
+        271,
+        761,
+        299,
+        782
+      ],
+      "distance_m": 107.06344531441185,
+      "implied_height_m": 1.9920014195657958
+    },
+    {
+      "id": 4,
+      "prompt": "truck",
+      "height_px": 39,
+      "foot_y": 777,
+      "box_xyxy": [
+        346,
+        739,
+        374,
+        777
+      ],
+      "distance_m": 147.1332560602281,
+      "implied_height_m": 4.8528984205186925
+    },
+    {
+      "id": 7,
+      "prompt": "truck",
+      "height_px": 37,
+      "foot_y": 809,
+      "box_xyxy": [
+        679,
+        773,
+        724,
+        809
+      ],
+      "distance_m": 43.334662512797145,
+      "implied_height_m": 1.3560099946389776
+    },
+    {
+      "id": 8,
+      "prompt": "car",
+      "height_px": 17,
+      "foot_y": 777,
+      "box_xyxy": [
+        295,
+        761,
+        307,
+        777
+      ],
+      "distance_m": 147.1332560602281,
+      "implied_height_m": 2.1153659781748146
+    },
+    {
+      "id": 10,
+      "prompt": "truck",
+      "height_px": 34,
+      "foot_y": 799,
+      "box_xyxy": [
+        663,
+        766,
+        699,
+        799
+      ],
+      "distance_m": 55.59007396646946,
+      "implied_height_m": 1.598460529477508
+    },
+    {
+      "id": 12,
+      "prompt": "truck",
+      "height_px": 22,
+      "foot_y": 782,
+      "box_xyxy": [
+        525,
+        761,
+        553,
+        782
+      ],
+      "distance_m": 107.06344531441185,
+      "implied_height_m": 1.9920014195657958
+    },
+    {
+      "id": 13,
+      "prompt": "truck",
+      "height_px": 28,
+      "foot_y": 777,
+      "box_xyxy": [
+        308,
+        750,
+        328,
+        777
+      ],
+      "distance_m": 147.1332560602281,
+      "implied_height_m": 3.4841321993467536
+    }
+  ],
+  "plume_foot_xy": [
+    782.8632478632478,
+    721.0
+  ],
+  "focal_px_used": 1182.4267662572627,
+  "plume_object": {
+    "id": 27,
+    "prompt": "building",
+    "box_xyxy": [
+      700,
+      721,
+      794,
+      760
+    ],
+    "gap_to_plume_px": 1.0,
+    "height_m": [
+      10.0,
+      6.0,
+      15.0
+    ],
+    "height_source": "típica (suposição)",
+    "confirmed_as_source": false,
+    "ground_y": 772.1421601041171,
+    "visible_bottom_y": 760,
+    "base_hidden": true,
+    "scale_m_per_px": 0.19553339123028096,
+    "distance_m": 231.20391548773733,
+    "distance_m_ci90": [
+      134.98023365310326,
+      368.6369823035302
+    ]
+  },
+  "plume_distance_min_m": 231.20391548773733,
+  "method": null,
+  "scale_m_per_px": null,
+  "note": "escala indeterminada. A construção 'building' [700, 721, 794, 760] encosta na base da pluma: se ela for a fonte, a pluma está a ~231 m (0.196 m/px) — confirme com --plume-object-is-source ou informe --plume-object-height. Se ela só esconde a base, essa é a distância mínima."
+}

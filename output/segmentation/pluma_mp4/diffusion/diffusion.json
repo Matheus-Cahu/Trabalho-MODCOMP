@@ -1,0 +1,4761 @@
+{
+  "video": "pluma.mp4",
+  "stride": 1,
+  "every": 1,
+  "weight": "tau",
+  "num_frames": 484,
+  "frames_with_fit": 180,
+  "u_px_s_median": 0.1719421986467189,
+  "u_px_s_iqr": [
+    -5.629009534820158,
+    3.206919892586181
+  ],
+  "velocity_pairs": 54,
+  "u_significant": false,
+  "flow_dt_s": 0.25,
+  "scale_m_per_px": null,
+  "wind_m_s": null,
+  "k_over_u_px_median": 11.12744140922364,
+  "k_over_u_m_median": null,
+  "u_m_s_median": null,
+  "k_px2_s_median": null,
+  "k_m2_s_median": null,
+  "growth_exponent_p_median": 0.7118291499052138,
+  "regime": "difusivo (fickiano, campo distante)",
+  "fit_r2_median": 0.9174530271490553,
+  "frames": [
+    {
+      "frame": 0,
+      "source_frame": 0,
+      "time_s": 0.046,
+      "plume_area_px": 64116,
+      "k_over_u_px": 6.641779081795376,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.909265549169363,
+      "growth_exponent_p": 0.4240435909702766,
+      "sections_used": 24,
+      "sections_total": 40,
+      "sections_truncated": 10
+    },
+    {
+      "frame": 1,
+      "source_frame": 1,
+      "time_s": 0.0798,
+      "plume_area_px": 63827,
+      "k_over_u_px": 6.640441134670484,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9072035384911199,
+      "growth_exponent_p": 0.4299380417231911,
+      "sections_used": 24,
+      "sections_total": 40,
+      "sections_truncated": 10
+    },
+    {
+      "frame": 2,
+      "source_frame": 2,
+      "time_s": 0.1135,
+      "plume_area_px": 63672,
+      "k_over_u_px": 6.616012418407831,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9083241206663792,
+      "growth_exponent_p": 0.4597303789155386,
+      "sections_used": 24,
+      "sections_total": 40,
+      "sections_truncated": 10
+    },
+    {
+      "frame": 3,
+      "source_frame": 3,
+      "time_s": 0.1473,
+      "plume_area_px": 64046,
+      "k_over_u_px": 3.5354826501203256,
+      "sigma0_px": 5.9357910534716565,
+      "fit_r2": 0.8814962454753857,
+      "growth_exponent_p": 0.6665579230895973,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 4,
+      "source_frame": 4,
+      "time_s": 0.181,
+      "plume_area_px": 64403,
+      "k_over_u_px": 3.514715704144988,
+      "sigma0_px": 5.80916862775544,
+      "fit_r2": 0.891054913576433,
+      "growth_exponent_p": 0.5956230350868887,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 5,
+      "source_frame": 5,
+      "time_s": 0.2148,
+      "plume_area_px": 64510,
+      "k_over_u_px": 3.514456647063777,
+      "sigma0_px": 6.032304167000472,
+      "fit_r2": 0.8901246350002512,
+      "growth_exponent_p": 0.3418753006735816,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 6,
+      "source_frame": 6,
+      "time_s": 0.2485,
+      "plume_area_px": 64636,
+      "k_over_u_px": 3.512028874932179,
+      "sigma0_px": 6.263521388866792,
+      "fit_r2": 0.8865125284843971,
+      "growth_exponent_p": 0.3386935700341095,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 7,
+      "source_frame": 7,
+      "time_s": 0.2823,
+      "plume_area_px": 64826,
+      "k_over_u_px": 3.5148684061329662,
+      "sigma0_px": 6.362115820648674,
+      "fit_r2": 0.8862658349964816,
+      "growth_exponent_p": 0.3389725260578382,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 8,
+      "source_frame": 8,
+      "time_s": 0.3161,
+      "plume_area_px": 64874,
+      "k_over_u_px": 3.486486076448506,
+      "sigma0_px": 6.811202108749245,
+      "fit_r2": 0.8899458409589291,
+      "growth_exponent_p": 0.3323686760515107,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11,
+      "u_px_s": 8.486623422950181,
+      "camera_shift_px": [
+        -0.91,
+        3.61
+      ]
+    },
+    {
+      "frame": 9,
+      "source_frame": 9,
+      "time_s": 0.3498,
+      "plume_area_px": 65051,
+      "k_over_u_px": 3.4780730718970805,
+      "sigma0_px": 6.96915990730559,
+      "fit_r2": 0.8929733039927383,
+      "growth_exponent_p": 0.3346202929063943,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 10,
+      "source_frame": 10,
+      "time_s": 0.3836,
+      "plume_area_px": 65114,
+      "k_over_u_px": 3.4714128291059736,
+      "sigma0_px": 7.138261432989001,
+      "fit_r2": 0.8965338977756534,
+      "growth_exponent_p": 0.3368267744323124,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 11,
+      "source_frame": 11,
+      "time_s": 0.4173,
+      "plume_area_px": 65455,
+      "k_over_u_px": 3.5244708208955373,
+      "sigma0_px": 7.053729369165698,
+      "fit_r2": 0.8803990950221978,
+      "growth_exponent_p": 0.3326851600479925,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 12,
+      "source_frame": 12,
+      "time_s": 0.4511,
+      "plume_area_px": 65876,
+      "k_over_u_px": 3.5484290526077893,
+      "sigma0_px": 6.4262537865478695,
+      "fit_r2": 0.8789055460132216,
+      "growth_exponent_p": 0.3416048090450539,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 13,
+      "source_frame": 13,
+      "time_s": 0.4848,
+      "plume_area_px": 66574,
+      "k_over_u_px": 3.5387578140477878,
+      "sigma0_px": 5.843094025526839,
+      "fit_r2": 0.8787405968010612,
+      "growth_exponent_p": 0.6682862192208725,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 11
+    },
+    {
+      "frame": 14,
+      "source_frame": 14,
+      "time_s": 0.5186,
+      "plume_area_px": 67590,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 15,
+      "source_frame": 15,
+      "time_s": 0.5523,
+      "plume_area_px": 67878,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 16,
+      "source_frame": 16,
+      "time_s": 0.5861,
+      "plume_area_px": 68122,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 16.496019599692094,
+      "camera_shift_px": [
+        -0.0,
+        3.84
+      ]
+    },
+    {
+      "frame": 17,
+      "source_frame": 17,
+      "time_s": 0.6199,
+      "plume_area_px": 68284,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 18,
+      "source_frame": 18,
+      "time_s": 0.6536,
+      "plume_area_px": 68330,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 19,
+      "source_frame": 19,
+      "time_s": 0.6874,
+      "plume_area_px": 68752,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 20,
+      "source_frame": 20,
+      "time_s": 0.7211,
+      "plume_area_px": 69245,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 21,
+      "source_frame": 21,
+      "time_s": 0.7549,
+      "plume_area_px": 69899,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 22,
+      "source_frame": 22,
+      "time_s": 0.7886,
+      "plume_area_px": 70350,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 23,
+      "source_frame": 23,
+      "time_s": 0.8224,
+      "plume_area_px": 70436,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 24,
+      "source_frame": 24,
+      "time_s": 0.8562,
+      "plume_area_px": 70551,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 0.1857430372235711,
+      "camera_shift_px": [
+        -7.86,
+        0.04
+      ]
+    },
+    {
+      "frame": 25,
+      "source_frame": 25,
+      "time_s": 0.8899,
+      "plume_area_px": 70711,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 26,
+      "source_frame": 26,
+      "time_s": 0.9237,
+      "plume_area_px": 71067,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 27,
+      "source_frame": 27,
+      "time_s": 0.9574,
+      "plume_area_px": 71482,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 28,
+      "source_frame": 28,
+      "time_s": 0.9912,
+      "plume_area_px": 72020,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 29,
+      "source_frame": 29,
+      "time_s": 1.0249,
+      "plume_area_px": 73177,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 30,
+      "source_frame": 30,
+      "time_s": 1.0587,
+      "plume_area_px": 73675,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 31,
+      "source_frame": 31,
+      "time_s": 1.0924,
+      "plume_area_px": 74501,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 32,
+      "source_frame": 32,
+      "time_s": 1.1262,
+      "plume_area_px": 74734,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 3.4781915080468697,
+      "camera_shift_px": [
+        -4.85,
+        6.43
+      ]
+    },
+    {
+      "frame": 33,
+      "source_frame": 33,
+      "time_s": 1.16,
+      "plume_area_px": 74842,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 34,
+      "source_frame": 34,
+      "time_s": 1.1937,
+      "plume_area_px": 75226,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 35,
+      "source_frame": 35,
+      "time_s": 1.2275,
+      "plume_area_px": 75386,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 36,
+      "source_frame": 36,
+      "time_s": 1.2612,
+      "plume_area_px": 75856,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 37,
+      "source_frame": 37,
+      "time_s": 1.295,
+      "plume_area_px": 76079,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 38,
+      "source_frame": 38,
+      "time_s": 1.3287,
+      "plume_area_px": 76431,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 39,
+      "source_frame": 39,
+      "time_s": 1.3625,
+      "plume_area_px": 76938,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 40,
+      "source_frame": 40,
+      "time_s": 1.3963,
+      "plume_area_px": 77342,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 0.8313895571548668,
+      "camera_shift_px": [
+        -10.85,
+        0.5
+      ]
+    },
+    {
+      "frame": 41,
+      "source_frame": 41,
+      "time_s": 1.43,
+      "plume_area_px": 77743,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 42,
+      "source_frame": 42,
+      "time_s": 1.4638,
+      "plume_area_px": 78203,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 43,
+      "source_frame": 43,
+      "time_s": 1.4975,
+      "plume_area_px": 78788,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 44,
+      "source_frame": 44,
+      "time_s": 1.5313,
+      "plume_area_px": 79287,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 45,
+      "source_frame": 45,
+      "time_s": 1.565,
+      "plume_area_px": 79701,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 46,
+      "source_frame": 46,
+      "time_s": 1.5988,
+      "plume_area_px": 80053,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 47,
+      "source_frame": 47,
+      "time_s": 1.6326,
+      "plume_area_px": 80403,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 48,
+      "source_frame": 48,
+      "time_s": 1.6663,
+      "plume_area_px": 80891,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -4.7785789115769886,
+      "camera_shift_px": [
+        -4.89,
+        5.73
+      ]
+    },
+    {
+      "frame": 49,
+      "source_frame": 49,
+      "time_s": 1.7001,
+      "plume_area_px": 80762,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 50,
+      "source_frame": 50,
+      "time_s": 1.7338,
+      "plume_area_px": 81042,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 51,
+      "source_frame": 51,
+      "time_s": 1.7676,
+      "plume_area_px": 81228,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 52,
+      "source_frame": 52,
+      "time_s": 1.8013,
+      "plume_area_px": 81571,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 53,
+      "source_frame": 53,
+      "time_s": 1.8351,
+      "plume_area_px": 82977,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 54,
+      "source_frame": 54,
+      "time_s": 1.8688,
+      "plume_area_px": 88124,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 55,
+      "source_frame": 55,
+      "time_s": 1.9026,
+      "plume_area_px": 91499,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 56,
+      "source_frame": 56,
+      "time_s": 1.9364,
+      "plume_area_px": 92608,
+      "k_over_u_px": 13.832442327799045,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.917363079763955,
+      "growth_exponent_p": 0.699822934728632,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": 0.15814136006986668,
+      "camera_shift_px": [
+        -0.01,
+        1.09
+      ]
+    },
+    {
+      "frame": 57,
+      "source_frame": 57,
+      "time_s": 1.9701,
+      "plume_area_px": 92827,
+      "k_over_u_px": 13.924269872786196,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.919383422568522,
+      "growth_exponent_p": 0.6919176797626504,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 58,
+      "source_frame": 58,
+      "time_s": 2.0039,
+      "plume_area_px": 93390,
+      "k_over_u_px": 13.874949959045262,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9175429745341555,
+      "growth_exponent_p": 0.6953404520559123,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 59,
+      "source_frame": 59,
+      "time_s": 2.0376,
+      "plume_area_px": 94297,
+      "k_over_u_px": 13.635175423389287,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.927473680480447,
+      "growth_exponent_p": 0.7002682746873377,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 60,
+      "source_frame": 60,
+      "time_s": 2.0714,
+      "plume_area_px": 94829,
+      "k_over_u_px": 13.880324493178971,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9230872988441459,
+      "growth_exponent_p": 0.6785951983164641,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 61,
+      "source_frame": 61,
+      "time_s": 2.1051,
+      "plume_area_px": 95397,
+      "k_over_u_px": 13.336619966235778,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9389058554685936,
+      "growth_exponent_p": 0.6713669940230615,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 62,
+      "source_frame": 62,
+      "time_s": 2.1389,
+      "plume_area_px": 96066,
+      "k_over_u_px": 13.189845329938583,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9427508966325214,
+      "growth_exponent_p": 0.6638351252229452,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 63,
+      "source_frame": 63,
+      "time_s": 2.1727,
+      "plume_area_px": 97968,
+      "k_over_u_px": 12.494785536681663,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9541018459005745,
+      "growth_exponent_p": 0.6679399177111743,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 64,
+      "source_frame": 64,
+      "time_s": 2.2064,
+      "plume_area_px": 100535,
+      "k_over_u_px": 11.2999572851284,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.925260483624574,
+      "growth_exponent_p": 0.6824436073296206,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24,
+      "u_px_s": -0.8743812759437425,
+      "camera_shift_px": [
+        -12.89,
+        0.08
+      ]
+    },
+    {
+      "frame": 65,
+      "source_frame": 65,
+      "time_s": 2.2402,
+      "plume_area_px": 100320,
+      "k_over_u_px": 11.182856801621384,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9494462593165136,
+      "growth_exponent_p": 0.662055764181557,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 66,
+      "source_frame": 66,
+      "time_s": 2.2739,
+      "plume_area_px": 101064,
+      "k_over_u_px": 10.319208186626867,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9283304810733635,
+      "growth_exponent_p": 0.6588092954630937,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 67,
+      "source_frame": 67,
+      "time_s": 2.3077,
+      "plume_area_px": 102373,
+      "k_over_u_px": 8.869087440792809,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8490644267981606,
+      "growth_exponent_p": 0.6478683155242968,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 68,
+      "source_frame": 68,
+      "time_s": 2.3414,
+      "plume_area_px": 103007,
+      "k_over_u_px": 9.014578915860803,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.871513352756845,
+      "growth_exponent_p": 0.6504623527826995,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 69,
+      "source_frame": 69,
+      "time_s": 2.3752,
+      "plume_area_px": 103680,
+      "k_over_u_px": 8.804320654009203,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8524583521834767,
+      "growth_exponent_p": 0.6457818057210246,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 70,
+      "source_frame": 70,
+      "time_s": 2.4089,
+      "plume_area_px": 104288,
+      "k_over_u_px": 10.150369876017189,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9025448489667933,
+      "growth_exponent_p": 0.660186768435328,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 71,
+      "source_frame": 71,
+      "time_s": 2.4427,
+      "plume_area_px": 104700,
+      "k_over_u_px": 9.961500308396472,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8898123306501772,
+      "growth_exponent_p": 0.6515915325559439,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 72,
+      "source_frame": 72,
+      "time_s": 2.4765,
+      "plume_area_px": 104792,
+      "k_over_u_px": 9.851566593330631,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8879924192000977,
+      "growth_exponent_p": 0.6523841592826456,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": 4.874298729996466,
+      "camera_shift_px": [
+        -10.09,
+        0.1
+      ]
+    },
+    {
+      "frame": 73,
+      "source_frame": 73,
+      "time_s": 2.5102,
+      "plume_area_px": 105108,
+      "k_over_u_px": 9.790666252557044,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8712759697301757,
+      "growth_exponent_p": 0.6558882781408455,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 74,
+      "source_frame": 74,
+      "time_s": 2.544,
+      "plume_area_px": 104994,
+      "k_over_u_px": 10.127461611369075,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8783388662244394,
+      "growth_exponent_p": 0.6558219928130878,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 75,
+      "source_frame": 75,
+      "time_s": 2.5777,
+      "plume_area_px": 105367,
+      "k_over_u_px": 10.233307476743917,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.906192757689044,
+      "growth_exponent_p": 0.6685858991621956,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 76,
+      "source_frame": 76,
+      "time_s": 2.6115,
+      "plume_area_px": 105771,
+      "k_over_u_px": 10.153570043990259,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8989011881308742,
+      "growth_exponent_p": 0.6696623355166258,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 77,
+      "source_frame": 77,
+      "time_s": 2.6452,
+      "plume_area_px": 105905,
+      "k_over_u_px": 10.203769339662486,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9050168763826791,
+      "growth_exponent_p": 0.6707433486380789,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 78,
+      "source_frame": 78,
+      "time_s": 2.679,
+      "plume_area_px": 105966,
+      "k_over_u_px": 9.9358178416079,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9090849663245522,
+      "growth_exponent_p": 0.6635092229640609,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 79,
+      "source_frame": 79,
+      "time_s": 2.7128,
+      "plume_area_px": 106194,
+      "k_over_u_px": 9.908217085336696,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.922495122078709,
+      "growth_exponent_p": 0.6668572698866279,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 80,
+      "source_frame": 80,
+      "time_s": 2.7465,
+      "plume_area_px": 108155,
+      "k_over_u_px": 10.010436568236983,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8800122626149802,
+      "growth_exponent_p": 0.6787611664043256,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -2.6507171316998575,
+      "camera_shift_px": [
+        -5.85,
+        2.0
+      ]
+    },
+    {
+      "frame": 81,
+      "source_frame": 81,
+      "time_s": 2.7803,
+      "plume_area_px": 105832,
+      "k_over_u_px": 9.793176448157814,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9018444081635457,
+      "growth_exponent_p": 0.6558672973579152,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 82,
+      "source_frame": 82,
+      "time_s": 2.814,
+      "plume_area_px": 106415,
+      "k_over_u_px": 9.982467262301029,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8892711620964351,
+      "growth_exponent_p": 0.6620742523339183,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 83,
+      "source_frame": 83,
+      "time_s": 2.8478,
+      "plume_area_px": 107095,
+      "k_over_u_px": 10.045879698413113,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8918148819332967,
+      "growth_exponent_p": 0.6609787574098559,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 84,
+      "source_frame": 84,
+      "time_s": 2.8815,
+      "plume_area_px": 107351,
+      "k_over_u_px": 10.12004657977878,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8910695433927452,
+      "growth_exponent_p": 0.6639832743216546,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 85,
+      "source_frame": 85,
+      "time_s": 2.9153,
+      "plume_area_px": 107319,
+      "k_over_u_px": 10.240320409732142,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8848250432974537,
+      "growth_exponent_p": 0.6639985277630132,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 86,
+      "source_frame": 86,
+      "time_s": 2.9491,
+      "plume_area_px": 107196,
+      "k_over_u_px": 10.249760630374873,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8833667676344049,
+      "growth_exponent_p": 0.6632283013641186,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 87,
+      "source_frame": 87,
+      "time_s": 2.9828,
+      "plume_area_px": 107276,
+      "k_over_u_px": 10.206330290164086,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8859576144776579,
+      "growth_exponent_p": 0.6608747879631353,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 88,
+      "source_frame": 88,
+      "time_s": 3.0166,
+      "plume_area_px": 107476,
+      "k_over_u_px": 10.421766078077951,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8868352884895171,
+      "growth_exponent_p": 0.6645353676217904,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": 2.9145792312206034,
+      "camera_shift_px": [
+        1.12,
+        0.26
+      ]
+    },
+    {
+      "frame": 89,
+      "source_frame": 89,
+      "time_s": 3.0503,
+      "plume_area_px": 107614,
+      "k_over_u_px": 10.257872583576663,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8877362800306533,
+      "growth_exponent_p": 0.6644402641200344,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 90,
+      "source_frame": 90,
+      "time_s": 3.0841,
+      "plume_area_px": 108026,
+      "k_over_u_px": 10.170921310265696,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9056477386078512,
+      "growth_exponent_p": 0.6763864738607881,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 91,
+      "source_frame": 91,
+      "time_s": 3.1178,
+      "plume_area_px": 108175,
+      "k_over_u_px": 10.2065235198624,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.899583486027975,
+      "growth_exponent_p": 0.6778325745361338,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 92,
+      "source_frame": 92,
+      "time_s": 3.1516,
+      "plume_area_px": 108129,
+      "k_over_u_px": 10.446302502066999,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9074892177733507,
+      "growth_exponent_p": 0.6818783635279884,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 93,
+      "source_frame": 93,
+      "time_s": 3.1853,
+      "plume_area_px": 107715,
+      "k_over_u_px": 10.159853467620472,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8922102105488395,
+      "growth_exponent_p": 0.6738655557401761,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 94,
+      "source_frame": 94,
+      "time_s": 3.2191,
+      "plume_area_px": 107304,
+      "k_over_u_px": 9.914211432268166,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8860135484996968,
+      "growth_exponent_p": 0.6676318426210114,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 95,
+      "source_frame": 95,
+      "time_s": 3.2529,
+      "plume_area_px": 106092,
+      "k_over_u_px": 9.406640781530054,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8931007443071446,
+      "growth_exponent_p": 0.6701065104884034,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 96,
+      "source_frame": 96,
+      "time_s": 3.2866,
+      "plume_area_px": 107759,
+      "k_over_u_px": 10.363118302144843,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9290505556595654,
+      "growth_exponent_p": 0.6949278123711174,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24,
+      "u_px_s": -0.29103913904750306,
+      "camera_shift_px": [
+        6.03,
+        -3.02
+      ]
+    },
+    {
+      "frame": 97,
+      "source_frame": 97,
+      "time_s": 3.3204,
+      "plume_area_px": 104427,
+      "k_over_u_px": 10.188823025839035,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9322385926783933,
+      "growth_exponent_p": 0.6921710009776508,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 98,
+      "source_frame": 98,
+      "time_s": 3.3541,
+      "plume_area_px": 103817,
+      "k_over_u_px": 10.390828611835023,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9407529566203102,
+      "growth_exponent_p": 0.6899234479627784,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 99,
+      "source_frame": 99,
+      "time_s": 3.3879,
+      "plume_area_px": 103598,
+      "k_over_u_px": 9.86764982125848,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9253647397143282,
+      "growth_exponent_p": 0.6908523886329031,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 100,
+      "source_frame": 100,
+      "time_s": 3.4216,
+      "plume_area_px": 103306,
+      "k_over_u_px": 9.89004528082771,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9225965672032508,
+      "growth_exponent_p": 0.6918356211357252,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 101,
+      "source_frame": 101,
+      "time_s": 3.4554,
+      "plume_area_px": 102860,
+      "k_over_u_px": 11.12075277873697,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9567132053520615,
+      "growth_exponent_p": 0.7072683637909322,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 102,
+      "source_frame": 102,
+      "time_s": 3.4892,
+      "plume_area_px": 101991,
+      "k_over_u_px": 10.707191318863826,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9496211986438549,
+      "growth_exponent_p": 0.7027401696976568,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 103,
+      "source_frame": 103,
+      "time_s": 3.5229,
+      "plume_area_px": 101210,
+      "k_over_u_px": 12.665118299051386,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9492152473214727,
+      "growth_exponent_p": 0.7149075276964755,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 104,
+      "source_frame": 104,
+      "time_s": 3.5567,
+      "plume_area_px": 99522,
+      "k_over_u_px": 13.344535404790784,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9426651051590392,
+      "growth_exponent_p": 0.7214325765459559,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": 35.23400045472263,
+      "camera_shift_px": [
+        17.88,
+        -0.03
+      ]
+    },
+    {
+      "frame": 105,
+      "source_frame": 105,
+      "time_s": 3.5904,
+      "plume_area_px": 97805,
+      "k_over_u_px": 13.853318923372347,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9188062497043681,
+      "growth_exponent_p": 0.7243355487581297,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 106,
+      "source_frame": 106,
+      "time_s": 3.6242,
+      "plume_area_px": 96051,
+      "k_over_u_px": 14.39226920389527,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9074873016387376,
+      "growth_exponent_p": 0.7372157503774526,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 107,
+      "source_frame": 107,
+      "time_s": 3.6579,
+      "plume_area_px": 94789,
+      "k_over_u_px": 11.623933018151526,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9239672792192387,
+      "growth_exponent_p": 0.6982581229084703,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 108,
+      "source_frame": 108,
+      "time_s": 3.6917,
+      "plume_area_px": 94220,
+      "k_over_u_px": 10.909274972161224,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.933327257704544,
+      "growth_exponent_p": 0.6976670327282134,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 109,
+      "source_frame": 109,
+      "time_s": 3.7254,
+      "plume_area_px": 92915,
+      "k_over_u_px": 10.641122807624198,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9304444709129503,
+      "growth_exponent_p": 0.6831866739434176,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 110,
+      "source_frame": 110,
+      "time_s": 3.7592,
+      "plume_area_px": 92097,
+      "k_over_u_px": 10.747338553040391,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9295582207939997,
+      "growth_exponent_p": 0.6826500235010395,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 111,
+      "source_frame": 111,
+      "time_s": 3.793,
+      "plume_area_px": 91139,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 112,
+      "source_frame": 112,
+      "time_s": 3.8267,
+      "plume_area_px": 91498,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 1.844234999513934,
+      "camera_shift_px": [
+        0.19,
+        0.04
+      ]
+    },
+    {
+      "frame": 113,
+      "source_frame": 113,
+      "time_s": 3.8605,
+      "plume_area_px": 89538,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 114,
+      "source_frame": 114,
+      "time_s": 3.8942,
+      "plume_area_px": 88834,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 115,
+      "source_frame": 115,
+      "time_s": 3.928,
+      "plume_area_px": 88547,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 116,
+      "source_frame": 116,
+      "time_s": 3.9617,
+      "plume_area_px": 88497,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 117,
+      "source_frame": 117,
+      "time_s": 3.9955,
+      "plume_area_px": 88410,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 118,
+      "source_frame": 118,
+      "time_s": 4.0293,
+      "plume_area_px": 88423,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 119,
+      "source_frame": 119,
+      "time_s": 4.063,
+      "plume_area_px": 88520,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 120,
+      "source_frame": 120,
+      "time_s": 4.0968,
+      "plume_area_px": 88639,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 23.813216755195327,
+      "camera_shift_px": [
+        7.81,
+        -0.03
+      ]
+    },
+    {
+      "frame": 121,
+      "source_frame": 121,
+      "time_s": 4.1305,
+      "plume_area_px": 88873,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 122,
+      "source_frame": 122,
+      "time_s": 4.1643,
+      "plume_area_px": 88992,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 123,
+      "source_frame": 123,
+      "time_s": 4.198,
+      "plume_area_px": 88991,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 124,
+      "source_frame": 124,
+      "time_s": 4.2318,
+      "plume_area_px": 89020,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 125,
+      "source_frame": 125,
+      "time_s": 4.2656,
+      "plume_area_px": 89043,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 126,
+      "source_frame": 126,
+      "time_s": 4.2993,
+      "plume_area_px": 89053,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 127,
+      "source_frame": 127,
+      "time_s": 4.3331,
+      "plume_area_px": 88937,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 128,
+      "source_frame": 128,
+      "time_s": 4.3668,
+      "plume_area_px": 88910,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -5.666539354356349,
+      "camera_shift_px": [
+        -0.65,
+        -1.25
+      ]
+    },
+    {
+      "frame": 129,
+      "source_frame": 129,
+      "time_s": 4.4006,
+      "plume_area_px": 88941,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 130,
+      "source_frame": 130,
+      "time_s": 4.4343,
+      "plume_area_px": 89026,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 131,
+      "source_frame": 131,
+      "time_s": 4.4681,
+      "plume_area_px": 89130,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 132,
+      "source_frame": 132,
+      "time_s": 4.5018,
+      "plume_area_px": 89140,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 133,
+      "source_frame": 133,
+      "time_s": 4.5356,
+      "plume_area_px": 89234,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 134,
+      "source_frame": 134,
+      "time_s": 4.5694,
+      "plume_area_px": 89241,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 135,
+      "source_frame": 135,
+      "time_s": 4.6031,
+      "plume_area_px": 89330,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 136,
+      "source_frame": 136,
+      "time_s": 4.6369,
+      "plume_area_px": 89360,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -15.81634848787473,
+      "camera_shift_px": [
+        -3.03,
+        0.09
+      ]
+    },
+    {
+      "frame": 137,
+      "source_frame": 137,
+      "time_s": 4.6706,
+      "plume_area_px": 89390,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 138,
+      "source_frame": 138,
+      "time_s": 4.7044,
+      "plume_area_px": 89424,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 139,
+      "source_frame": 139,
+      "time_s": 4.7381,
+      "plume_area_px": 89573,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 140,
+      "source_frame": 140,
+      "time_s": 4.7719,
+      "plume_area_px": 89645,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 141,
+      "source_frame": 141,
+      "time_s": 4.8057,
+      "plume_area_px": 89679,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 142,
+      "source_frame": 142,
+      "time_s": 4.8394,
+      "plume_area_px": 89885,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 143,
+      "source_frame": 143,
+      "time_s": 4.8732,
+      "plume_area_px": 89912,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 144,
+      "source_frame": 144,
+      "time_s": 4.9069,
+      "plume_area_px": 90001,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 0.0734042243204688,
+      "camera_shift_px": [
+        -3.04,
+        0.03
+      ]
+    },
+    {
+      "frame": 145,
+      "source_frame": 145,
+      "time_s": 4.9407,
+      "plume_area_px": 90033,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 146,
+      "source_frame": 146,
+      "time_s": 4.9744,
+      "plume_area_px": 90036,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 147,
+      "source_frame": 147,
+      "time_s": 5.0082,
+      "plume_area_px": 90153,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 148,
+      "source_frame": 148,
+      "time_s": 5.0419,
+      "plume_area_px": 90772,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 149,
+      "source_frame": 149,
+      "time_s": 5.0757,
+      "plume_area_px": 91078,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 150,
+      "source_frame": 150,
+      "time_s": 5.1095,
+      "plume_area_px": 90672,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 151,
+      "source_frame": 151,
+      "time_s": 5.1432,
+      "plume_area_px": 90831,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 152,
+      "source_frame": 152,
+      "time_s": 5.177,
+      "plume_area_px": 90348,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -8.168704872969341,
+      "camera_shift_px": [
+        -2.84,
+        -0.03
+      ]
+    },
+    {
+      "frame": 153,
+      "source_frame": 153,
+      "time_s": 5.2107,
+      "plume_area_px": 90756,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 154,
+      "source_frame": 154,
+      "time_s": 5.2445,
+      "plume_area_px": 90569,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 155,
+      "source_frame": 155,
+      "time_s": 5.2782,
+      "plume_area_px": 90116,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 156,
+      "source_frame": 156,
+      "time_s": 5.312,
+      "plume_area_px": 90510,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 157,
+      "source_frame": 157,
+      "time_s": 5.3458,
+      "plume_area_px": 90384,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 158,
+      "source_frame": 158,
+      "time_s": 5.3795,
+      "plume_area_px": 90378,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 159,
+      "source_frame": 159,
+      "time_s": 5.4133,
+      "plume_area_px": 90747,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 160,
+      "source_frame": 160,
+      "time_s": 5.447,
+      "plume_area_px": 91113,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 1.3041514105477903,
+      "camera_shift_px": [
+        0.2,
+        0.09
+      ]
+    },
+    {
+      "frame": 161,
+      "source_frame": 161,
+      "time_s": 5.4808,
+      "plume_area_px": 89866,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 162,
+      "source_frame": 162,
+      "time_s": 5.5145,
+      "plume_area_px": 89734,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 163,
+      "source_frame": 163,
+      "time_s": 5.5483,
+      "plume_area_px": 89196,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 164,
+      "source_frame": 164,
+      "time_s": 5.5821,
+      "plume_area_px": 89593,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 165,
+      "source_frame": 165,
+      "time_s": 5.6158,
+      "plume_area_px": 89641,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 166,
+      "source_frame": 166,
+      "time_s": 5.6496,
+      "plume_area_px": 89530,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 167,
+      "source_frame": 167,
+      "time_s": 5.6833,
+      "plume_area_px": 90151,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 168,
+      "source_frame": 168,
+      "time_s": 5.7171,
+      "plume_area_px": 90022,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -16.906223451761175,
+      "camera_shift_px": [
+        -2.16,
+        2.06
+      ]
+    },
+    {
+      "frame": 169,
+      "source_frame": 169,
+      "time_s": 5.7508,
+      "plume_area_px": 91551,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 170,
+      "source_frame": 170,
+      "time_s": 5.7846,
+      "plume_area_px": 93390,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 171,
+      "source_frame": 171,
+      "time_s": 5.8183,
+      "plume_area_px": 94265,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 172,
+      "source_frame": 172,
+      "time_s": 5.8521,
+      "plume_area_px": 95850,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 173,
+      "source_frame": 173,
+      "time_s": 5.8859,
+      "plume_area_px": 97989,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 174,
+      "source_frame": 174,
+      "time_s": 5.9196,
+      "plume_area_px": 98138,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 175,
+      "source_frame": 175,
+      "time_s": 5.9534,
+      "plume_area_px": 98341,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 176,
+      "source_frame": 176,
+      "time_s": 5.9871,
+      "plume_area_px": 98424,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 19.813264238564503,
+      "camera_shift_px": [
+        -0.79,
+        16.75
+      ]
+    },
+    {
+      "frame": 177,
+      "source_frame": 177,
+      "time_s": 6.0209,
+      "plume_area_px": 98853,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 178,
+      "source_frame": 178,
+      "time_s": 6.0546,
+      "plume_area_px": 98700,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 179,
+      "source_frame": 179,
+      "time_s": 6.0884,
+      "plume_area_px": 98651,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 180,
+      "source_frame": 180,
+      "time_s": 6.1221,
+      "plume_area_px": 98155,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 181,
+      "source_frame": 181,
+      "time_s": 6.1559,
+      "plume_area_px": 98100,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 182,
+      "source_frame": 182,
+      "time_s": 6.1897,
+      "plume_area_px": 98629,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 183,
+      "source_frame": 183,
+      "time_s": 6.2234,
+      "plume_area_px": 99446,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 184,
+      "source_frame": 184,
+      "time_s": 6.2572,
+      "plume_area_px": 99901,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -20.422504179913577,
+      "camera_shift_px": [
+        -5.75,
+        0.11
+      ]
+    },
+    {
+      "frame": 185,
+      "source_frame": 185,
+      "time_s": 6.2909,
+      "plume_area_px": 100548,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 186,
+      "source_frame": 186,
+      "time_s": 6.3247,
+      "plume_area_px": 101441,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 187,
+      "source_frame": 187,
+      "time_s": 6.3584,
+      "plume_area_px": 101184,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 188,
+      "source_frame": 188,
+      "time_s": 6.3922,
+      "plume_area_px": 101432,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 189,
+      "source_frame": 189,
+      "time_s": 6.426,
+      "plume_area_px": 101589,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 190,
+      "source_frame": 190,
+      "time_s": 6.4597,
+      "plume_area_px": 101651,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 191,
+      "source_frame": 191,
+      "time_s": 6.4935,
+      "plume_area_px": 102047,
+      "k_over_u_px": 11.134130039710309,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9348019239572855,
+      "growth_exponent_p": 0.7042567051968368,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 192,
+      "source_frame": 192,
+      "time_s": 6.5272,
+      "plume_area_px": 102860,
+      "k_over_u_px": 11.154872672083856,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9375593751150326,
+      "growth_exponent_p": 0.7046632293720627,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28,
+      "u_px_s": 2.8524884194706948,
+      "camera_shift_px": [
+        -2.74,
+        0.02
+      ]
+    },
+    {
+      "frame": 193,
+      "source_frame": 193,
+      "time_s": 6.561,
+      "plume_area_px": 101769,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 194,
+      "source_frame": 194,
+      "time_s": 6.5947,
+      "plume_area_px": 101780,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 195,
+      "source_frame": 195,
+      "time_s": 6.6285,
+      "plume_area_px": 101817,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 196,
+      "source_frame": 196,
+      "time_s": 6.6622,
+      "plume_area_px": 101980,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 197,
+      "source_frame": 197,
+      "time_s": 6.696,
+      "plume_area_px": 101960,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 198,
+      "source_frame": 198,
+      "time_s": 6.7298,
+      "plume_area_px": 101410,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 199,
+      "source_frame": 199,
+      "time_s": 6.7635,
+      "plume_area_px": 101597,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 200,
+      "source_frame": 200,
+      "time_s": 6.7973,
+      "plume_area_px": 102016,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 0.8091540652366395,
+      "camera_shift_px": [
+        0.12,
+        0.06
+      ]
+    },
+    {
+      "frame": 201,
+      "source_frame": 201,
+      "time_s": 6.831,
+      "plume_area_px": 101483,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 202,
+      "source_frame": 202,
+      "time_s": 6.8648,
+      "plume_area_px": 101692,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 203,
+      "source_frame": 203,
+      "time_s": 6.8985,
+      "plume_area_px": 101114,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 204,
+      "source_frame": 204,
+      "time_s": 6.9323,
+      "plume_area_px": 101173,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 205,
+      "source_frame": 205,
+      "time_s": 6.9661,
+      "plume_area_px": 101234,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 206,
+      "source_frame": 206,
+      "time_s": 6.9998,
+      "plume_area_px": 101355,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 207,
+      "source_frame": 207,
+      "time_s": 7.0336,
+      "plume_area_px": 101608,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 208,
+      "source_frame": 208,
+      "time_s": 7.0673,
+      "plume_area_px": 102891,
+      "k_over_u_px": 11.21917447114972,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9388488475454411,
+      "growth_exponent_p": 0.7102705705454453,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28,
+      "u_px_s": 0.6544782280701218,
+      "camera_shift_px": [
+        0.29,
+        0.03
+      ]
+    },
+    {
+      "frame": 209,
+      "source_frame": 209,
+      "time_s": 7.1011,
+      "plume_area_px": 101532,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 210,
+      "source_frame": 210,
+      "time_s": 7.1348,
+      "plume_area_px": 101511,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 211,
+      "source_frame": 211,
+      "time_s": 7.1686,
+      "plume_area_px": 101507,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 212,
+      "source_frame": 212,
+      "time_s": 7.2023,
+      "plume_area_px": 101450,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 213,
+      "source_frame": 213,
+      "time_s": 7.2361,
+      "plume_area_px": 101354,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 214,
+      "source_frame": 214,
+      "time_s": 7.2699,
+      "plume_area_px": 101498,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 215,
+      "source_frame": 215,
+      "time_s": 7.3036,
+      "plume_area_px": 101330,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 216,
+      "source_frame": 216,
+      "time_s": 7.3374,
+      "plume_area_px": 101411,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 3.241440713194378,
+      "camera_shift_px": [
+        0.82,
+        1.14
+      ]
+    },
+    {
+      "frame": 217,
+      "source_frame": 217,
+      "time_s": 7.3711,
+      "plume_area_px": 100923,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 218,
+      "source_frame": 218,
+      "time_s": 7.4049,
+      "plume_area_px": 100970,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 219,
+      "source_frame": 219,
+      "time_s": 7.4386,
+      "plume_area_px": 101495,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 220,
+      "source_frame": 220,
+      "time_s": 7.4724,
+      "plume_area_px": 101841,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 221,
+      "source_frame": 221,
+      "time_s": 7.5062,
+      "plume_area_px": 101893,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 222,
+      "source_frame": 222,
+      "time_s": 7.5399,
+      "plume_area_px": 102119,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 223,
+      "source_frame": 223,
+      "time_s": 7.5737,
+      "plume_area_px": 102003,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 224,
+      "source_frame": 224,
+      "time_s": 7.6074,
+      "plume_area_px": 103348,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 0.5313680477335914,
+      "camera_shift_px": [
+        -0.19,
+        0.87
+      ]
+    },
+    {
+      "frame": 225,
+      "source_frame": 225,
+      "time_s": 7.6412,
+      "plume_area_px": 102126,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 226,
+      "source_frame": 226,
+      "time_s": 7.6749,
+      "plume_area_px": 102236,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 227,
+      "source_frame": 227,
+      "time_s": 7.7087,
+      "plume_area_px": 102310,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 228,
+      "source_frame": 228,
+      "time_s": 7.7425,
+      "plume_area_px": 102369,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 229,
+      "source_frame": 229,
+      "time_s": 7.7762,
+      "plume_area_px": 102306,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 230,
+      "source_frame": 230,
+      "time_s": 7.81,
+      "plume_area_px": 102484,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 231,
+      "source_frame": 231,
+      "time_s": 7.8437,
+      "plume_area_px": 102875,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 232,
+      "source_frame": 232,
+      "time_s": 7.8775,
+      "plume_area_px": 103322,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 0.4339848215971355,
+      "camera_shift_px": [
+        0.11,
+        -0.02
+      ]
+    },
+    {
+      "frame": 233,
+      "source_frame": 233,
+      "time_s": 7.9112,
+      "plume_area_px": 103058,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 234,
+      "source_frame": 234,
+      "time_s": 7.945,
+      "plume_area_px": 102933,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 235,
+      "source_frame": 235,
+      "time_s": 7.9787,
+      "plume_area_px": 102906,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 236,
+      "source_frame": 236,
+      "time_s": 8.0125,
+      "plume_area_px": 102990,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 237,
+      "source_frame": 237,
+      "time_s": 8.0463,
+      "plume_area_px": 103207,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 238,
+      "source_frame": 238,
+      "time_s": 8.08,
+      "plume_area_px": 103312,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 239,
+      "source_frame": 239,
+      "time_s": 8.1138,
+      "plume_area_px": 103079,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 240,
+      "source_frame": 240,
+      "time_s": 8.1475,
+      "plume_area_px": 103864,
+      "k_over_u_px": 11.34595016361812,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9405118197051998,
+      "growth_exponent_p": 0.702559293757096,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 27,
+      "u_px_s": 3.0899651202560996,
+      "camera_shift_px": [
+        1.63,
+        -0.05
+      ]
+    },
+    {
+      "frame": 241,
+      "source_frame": 241,
+      "time_s": 8.1813,
+      "plume_area_px": 102030,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 242,
+      "source_frame": 242,
+      "time_s": 8.215,
+      "plume_area_px": 101956,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 243,
+      "source_frame": 243,
+      "time_s": 8.2488,
+      "plume_area_px": 102672,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 244,
+      "source_frame": 244,
+      "time_s": 8.2826,
+      "plume_area_px": 101940,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 245,
+      "source_frame": 245,
+      "time_s": 8.3163,
+      "plume_area_px": 102549,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 246,
+      "source_frame": 246,
+      "time_s": 8.3501,
+      "plume_area_px": 102543,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 247,
+      "source_frame": 247,
+      "time_s": 8.3838,
+      "plume_area_px": 102413,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 248,
+      "source_frame": 248,
+      "time_s": 8.4176,
+      "plume_area_px": 103355,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -13.735903045095533,
+      "camera_shift_px": [
+        -4.76,
+        -0.83
+      ]
+    },
+    {
+      "frame": 249,
+      "source_frame": 249,
+      "time_s": 8.4513,
+      "plume_area_px": 104255,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 250,
+      "source_frame": 250,
+      "time_s": 8.4851,
+      "plume_area_px": 105132,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 251,
+      "source_frame": 251,
+      "time_s": 8.5189,
+      "plume_area_px": 105339,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 252,
+      "source_frame": 252,
+      "time_s": 8.5526,
+      "plume_area_px": 106360,
+      "k_over_u_px": 13.50800069996054,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8952393368056502,
+      "growth_exponent_p": 0.7304795067475557,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 253,
+      "source_frame": 253,
+      "time_s": 8.5864,
+      "plume_area_px": 106471,
+      "k_over_u_px": 14.788417437442199,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9045779217399064,
+      "growth_exponent_p": 0.7517302441178402,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 254,
+      "source_frame": 254,
+      "time_s": 8.6201,
+      "plume_area_px": 106895,
+      "k_over_u_px": 14.66355265572774,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.902058835956896,
+      "growth_exponent_p": 0.7493226086548669,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 255,
+      "source_frame": 255,
+      "time_s": 8.6539,
+      "plume_area_px": 106840,
+      "k_over_u_px": 14.112549734701641,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9204875185958596,
+      "growth_exponent_p": 0.7472216277228159,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 256,
+      "source_frame": 256,
+      "time_s": 8.6876,
+      "plume_area_px": 108866,
+      "k_over_u_px": 14.698180211048532,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9189160532062464,
+      "growth_exponent_p": 0.7769716690962225,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -25.117106482278906,
+      "camera_shift_px": [
+        -13.86,
+        -3.01
+      ]
+    },
+    {
+      "frame": 257,
+      "source_frame": 257,
+      "time_s": 8.7214,
+      "plume_area_px": 106515,
+      "k_over_u_px": 14.181146097354219,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9404576799588577,
+      "growth_exponent_p": 0.7543386954073337,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 258,
+      "source_frame": 258,
+      "time_s": 8.7551,
+      "plume_area_px": 106264,
+      "k_over_u_px": 14.053000755820474,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9458362039454549,
+      "growth_exponent_p": 0.7320354937268078,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 259,
+      "source_frame": 259,
+      "time_s": 8.7889,
+      "plume_area_px": 106415,
+      "k_over_u_px": 14.008872272934964,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9471549463591099,
+      "growth_exponent_p": 0.7309205254051304,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 260,
+      "source_frame": 260,
+      "time_s": 8.8227,
+      "plume_area_px": 106372,
+      "k_over_u_px": 13.976961665533418,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9474007162238176,
+      "growth_exponent_p": 0.7333123812997876,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 261,
+      "source_frame": 261,
+      "time_s": 8.8564,
+      "plume_area_px": 106413,
+      "k_over_u_px": 13.941442626236315,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9477290469036499,
+      "growth_exponent_p": 0.7320439778712489,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 262,
+      "source_frame": 262,
+      "time_s": 8.8902,
+      "plume_area_px": 106704,
+      "k_over_u_px": 13.975704971536103,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.945651633770541,
+      "growth_exponent_p": 0.732435355620131,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 263,
+      "source_frame": 263,
+      "time_s": 8.9239,
+      "plume_area_px": 107045,
+      "k_over_u_px": 14.014763595877,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9440429596526003,
+      "growth_exponent_p": 0.7365523986807816,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 264,
+      "source_frame": 264,
+      "time_s": 8.9577,
+      "plume_area_px": 107121,
+      "k_over_u_px": 13.913884208178764,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9468560537680344,
+      "growth_exponent_p": 0.7339692382202587,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -7.698355042239882,
+      "camera_shift_px": [
+        -6.16,
+        -3.91
+      ]
+    },
+    {
+      "frame": 265,
+      "source_frame": 265,
+      "time_s": 8.9914,
+      "plume_area_px": 107355,
+      "k_over_u_px": 13.914068954608735,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9447503979484257,
+      "growth_exponent_p": 0.7424320962673226,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 266,
+      "source_frame": 266,
+      "time_s": 9.0252,
+      "plume_area_px": 107510,
+      "k_over_u_px": 13.92295417124418,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9458656294067045,
+      "growth_exponent_p": 0.7377892330092071,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 267,
+      "source_frame": 267,
+      "time_s": 9.059,
+      "plume_area_px": 107619,
+      "k_over_u_px": 13.766504674947022,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9474233954916393,
+      "growth_exponent_p": 0.731737329742693,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 268,
+      "source_frame": 268,
+      "time_s": 9.0927,
+      "plume_area_px": 108293,
+      "k_over_u_px": 13.976452870119031,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9418401151174723,
+      "growth_exponent_p": 0.7387246243861239,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 269,
+      "source_frame": 269,
+      "time_s": 9.1265,
+      "plume_area_px": 108244,
+      "k_over_u_px": 13.764728997141614,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9477677445712096,
+      "growth_exponent_p": 0.732952499257882,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 270,
+      "source_frame": 270,
+      "time_s": 9.1602,
+      "plume_area_px": 107785,
+      "k_over_u_px": 13.649811320297356,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9496448602471137,
+      "growth_exponent_p": 0.7204886646121935,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 271,
+      "source_frame": 271,
+      "time_s": 9.194,
+      "plume_area_px": 107587,
+      "k_over_u_px": 13.636843370375374,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9506819663488332,
+      "growth_exponent_p": 0.7207139176418033,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 272,
+      "source_frame": 272,
+      "time_s": 9.2277,
+      "plume_area_px": 109428,
+      "k_over_u_px": 14.139187526508673,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9422633823372739,
+      "growth_exponent_p": 0.7193832300367107,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -0.6285821431121607,
+      "camera_shift_px": [
+        -2.52,
+        0.03
+      ]
+    },
+    {
+      "frame": 273,
+      "source_frame": 273,
+      "time_s": 9.2615,
+      "plume_area_px": 107289,
+      "k_over_u_px": 13.353393153836546,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9559607462244359,
+      "growth_exponent_p": 0.7183984484983514,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 274,
+      "source_frame": 274,
+      "time_s": 9.2952,
+      "plume_area_px": 107447,
+      "k_over_u_px": 13.445323736383864,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9546047534482491,
+      "growth_exponent_p": 0.7188424280435781,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 275,
+      "source_frame": 275,
+      "time_s": 9.329,
+      "plume_area_px": 107463,
+      "k_over_u_px": 13.385129070559932,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9557386735344906,
+      "growth_exponent_p": 0.7200105748803127,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 276,
+      "source_frame": 276,
+      "time_s": 9.3628,
+      "plume_area_px": 107614,
+      "k_over_u_px": 13.393310384637301,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9549207994856882,
+      "growth_exponent_p": 0.7181860047420588,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 277,
+      "source_frame": 277,
+      "time_s": 9.3965,
+      "plume_area_px": 107556,
+      "k_over_u_px": 13.35873424117589,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9559295709153712,
+      "growth_exponent_p": 0.7180903327472583,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 278,
+      "source_frame": 278,
+      "time_s": 9.4303,
+      "plume_area_px": 107570,
+      "k_over_u_px": 13.33731971771856,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.956671335840565,
+      "growth_exponent_p": 0.7169951219002761,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 279,
+      "source_frame": 279,
+      "time_s": 9.464,
+      "plume_area_px": 107424,
+      "k_over_u_px": 13.42904639548185,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9556022969395171,
+      "growth_exponent_p": 0.7224224022279444,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 280,
+      "source_frame": 280,
+      "time_s": 9.4978,
+      "plume_area_px": 106620,
+      "k_over_u_px": 13.507781544671115,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.954747452863116,
+      "growth_exponent_p": 0.7210973014753365,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24,
+      "u_px_s": -2.383054535104117,
+      "camera_shift_px": [
+        -1.25,
+        0.08
+      ]
+    },
+    {
+      "frame": 281,
+      "source_frame": 281,
+      "time_s": 9.5315,
+      "plume_area_px": 106183,
+      "k_over_u_px": 13.53620230724424,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.951551399577213,
+      "growth_exponent_p": 0.7186833051504297,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 282,
+      "source_frame": 282,
+      "time_s": 9.5653,
+      "plume_area_px": 105302,
+      "k_over_u_px": 13.298032744358729,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9558895800799004,
+      "growth_exponent_p": 0.721607113524512,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 283,
+      "source_frame": 283,
+      "time_s": 9.5991,
+      "plume_area_px": 104270,
+      "k_over_u_px": 12.923475846657693,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9565038635790768,
+      "growth_exponent_p": 0.7173158747440921,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 284,
+      "source_frame": 284,
+      "time_s": 9.6328,
+      "plume_area_px": 103592,
+      "k_over_u_px": 13.01418509564341,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9539889310954345,
+      "growth_exponent_p": 0.7133174339495874,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 285,
+      "source_frame": 285,
+      "time_s": 9.6666,
+      "plume_area_px": 102715,
+      "k_over_u_px": 12.829630301098168,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9504527912746048,
+      "growth_exponent_p": 0.7130953904871374,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 286,
+      "source_frame": 286,
+      "time_s": 9.7003,
+      "plume_area_px": 103377,
+      "k_over_u_px": 12.428775855450644,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9402999729100682,
+      "growth_exponent_p": 0.7087557936398904,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 287,
+      "source_frame": 287,
+      "time_s": 9.7341,
+      "plume_area_px": 103694,
+      "k_over_u_px": 12.678432294446544,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9505677639192239,
+      "growth_exponent_p": 0.7105629093232902,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 288,
+      "source_frame": 288,
+      "time_s": 9.7678,
+      "plume_area_px": 108069,
+      "k_over_u_px": 13.282170917162881,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9489525496216789,
+      "growth_exponent_p": 0.7819797360037609,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -22.100883966307915,
+      "camera_shift_px": [
+        -5.33,
+        0.11
+      ]
+    },
+    {
+      "frame": 289,
+      "source_frame": 289,
+      "time_s": 9.8016,
+      "plume_area_px": 109023,
+      "k_over_u_px": 12.370931997875118,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9591078538403367,
+      "growth_exponent_p": 0.7284183482566173,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 290,
+      "source_frame": 290,
+      "time_s": 9.8353,
+      "plume_area_px": 109038,
+      "k_over_u_px": 12.243366879309862,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9498059765248809,
+      "growth_exponent_p": 0.7198741430508967,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 291,
+      "source_frame": 291,
+      "time_s": 9.8691,
+      "plume_area_px": 108805,
+      "k_over_u_px": 12.679823645838974,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9545151483901779,
+      "growth_exponent_p": 0.7451850565713098,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 23
+    },
+    {
+      "frame": 292,
+      "source_frame": 292,
+      "time_s": 9.9029,
+      "plume_area_px": 112896,
+      "k_over_u_px": 11.689137732428167,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9460757786547063,
+      "growth_exponent_p": 0.7294345858903415,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 293,
+      "source_frame": 293,
+      "time_s": 9.9366,
+      "plume_area_px": 117821,
+      "k_over_u_px": 12.26197179724417,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9560110985664747,
+      "growth_exponent_p": 0.7344422948842414,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 294,
+      "source_frame": 294,
+      "time_s": 9.9704,
+      "plume_area_px": 115882,
+      "k_over_u_px": 13.220495767743513,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9510355174618457,
+      "growth_exponent_p": 0.733238729659139,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 295,
+      "source_frame": 295,
+      "time_s": 10.0041,
+      "plume_area_px": 110379,
+      "k_over_u_px": 12.09582887402788,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9311537234422557,
+      "growth_exponent_p": 0.7233641405584758,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 296,
+      "source_frame": 296,
+      "time_s": 10.0379,
+      "plume_area_px": 102698,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -5.516420076211586,
+      "camera_shift_px": [
+        -0.15,
+        0.05
+      ]
+    },
+    {
+      "frame": 297,
+      "source_frame": 297,
+      "time_s": 10.0716,
+      "plume_area_px": 95059,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 298,
+      "source_frame": 298,
+      "time_s": 10.1054,
+      "plume_area_px": 83736,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 299,
+      "source_frame": 299,
+      "time_s": 10.1392,
+      "plume_area_px": 69536,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 300,
+      "source_frame": 300,
+      "time_s": 10.1729,
+      "plume_area_px": 56214,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 301,
+      "source_frame": 301,
+      "time_s": 10.2067,
+      "plume_area_px": 49495,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 302,
+      "source_frame": 302,
+      "time_s": 10.2404,
+      "plume_area_px": 44931,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 303,
+      "source_frame": 303,
+      "time_s": 10.2742,
+      "plume_area_px": 42226,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 304,
+      "source_frame": 304,
+      "time_s": 10.3079,
+      "plume_area_px": 40565,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 5.796793308927186,
+      "camera_shift_px": [
+        0.85,
+        0.92
+      ]
+    },
+    {
+      "frame": 305,
+      "source_frame": 305,
+      "time_s": 10.3417,
+      "plume_area_px": 39946,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 306,
+      "source_frame": 306,
+      "time_s": 10.3755,
+      "plume_area_px": 39975,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 307,
+      "source_frame": 307,
+      "time_s": 10.4092,
+      "plume_area_px": 40941,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 308,
+      "source_frame": 308,
+      "time_s": 10.443,
+      "plume_area_px": 41540,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 309,
+      "source_frame": 309,
+      "time_s": 10.4767,
+      "plume_area_px": 41427,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 310,
+      "source_frame": 310,
+      "time_s": 10.5105,
+      "plume_area_px": 41970,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 311,
+      "source_frame": 311,
+      "time_s": 10.5442,
+      "plume_area_px": 43180,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 312,
+      "source_frame": 312,
+      "time_s": 10.578,
+      "plume_area_px": 44684,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 25.86877184707232,
+      "camera_shift_px": [
+        0.9,
+        3.22
+      ]
+    },
+    {
+      "frame": 313,
+      "source_frame": 313,
+      "time_s": 10.6117,
+      "plume_area_px": 46787,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 314,
+      "source_frame": 314,
+      "time_s": 10.6455,
+      "plume_area_px": 47112,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 315,
+      "source_frame": 315,
+      "time_s": 10.6793,
+      "plume_area_px": 49876,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 316,
+      "source_frame": 316,
+      "time_s": 10.713,
+      "plume_area_px": 51986,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 317,
+      "source_frame": 317,
+      "time_s": 10.7468,
+      "plume_area_px": 53045,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 318,
+      "source_frame": 318,
+      "time_s": 10.7805,
+      "plume_area_px": 53230,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 319,
+      "source_frame": 319,
+      "time_s": 10.8143,
+      "plume_area_px": 52640,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 320,
+      "source_frame": 320,
+      "time_s": 10.848,
+      "plume_area_px": 50793,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -17.399187015613037,
+      "camera_shift_px": [
+        -0.02,
+        0.49
+      ]
+    },
+    {
+      "frame": 321,
+      "source_frame": 321,
+      "time_s": 10.8818,
+      "plume_area_px": 40368,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 322,
+      "source_frame": 322,
+      "time_s": 10.9156,
+      "plume_area_px": 28740,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 323,
+      "source_frame": 323,
+      "time_s": 10.9493,
+      "plume_area_px": 21560,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 324,
+      "source_frame": 324,
+      "time_s": 10.9831,
+      "plume_area_px": 15629,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 325,
+      "source_frame": 325,
+      "time_s": 11.0168,
+      "plume_area_px": 12339,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 326,
+      "source_frame": 326,
+      "time_s": 11.0506,
+      "plume_area_px": 10843,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 327,
+      "source_frame": 327,
+      "time_s": 11.0843,
+      "plume_area_px": 8959,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 328,
+      "source_frame": 328,
+      "time_s": 11.1181,
+      "plume_area_px": 11476,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": 29.105397166167286,
+      "camera_shift_px": [
+        0.19,
+        0.83
+      ]
+    },
+    {
+      "frame": 329,
+      "source_frame": 329,
+      "time_s": 11.1518,
+      "plume_area_px": 7652,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 330,
+      "source_frame": 330,
+      "time_s": 11.1856,
+      "plume_area_px": 6237,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 331,
+      "source_frame": 331,
+      "time_s": 11.2194,
+      "plume_area_px": 4192,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 332,
+      "source_frame": 332,
+      "time_s": 11.2531,
+      "plume_area_px": 3001,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 333,
+      "source_frame": 333,
+      "time_s": 11.2869,
+      "plume_area_px": 1425,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 334,
+      "source_frame": 334,
+      "time_s": 11.3206,
+      "plume_area_px": 704,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 335,
+      "source_frame": 335,
+      "time_s": 11.3544,
+      "plume_area_px": 0
+    },
+    {
+      "frame": 336,
+      "source_frame": 336,
+      "time_s": 11.3881,
+      "plume_area_px": 0
+    },
+    {
+      "frame": 337,
+      "source_frame": 337,
+      "time_s": 11.4219,
+      "plume_area_px": 0
+    },
+    {
+      "frame": 338,
+      "source_frame": 338,
+      "time_s": 11.4557,
+      "plume_area_px": 0
+    },
+    {
+      "frame": 339,
+      "source_frame": 339,
+      "time_s": 11.4894,
+      "plume_area_px": 0
+    },
+    {
+      "frame": 340,
+      "source_frame": 340,
+      "time_s": 11.5232,
+      "plume_area_px": 1120,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 341,
+      "source_frame": 341,
+      "time_s": 11.5569,
+      "plume_area_px": 1875,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 342,
+      "source_frame": 342,
+      "time_s": 11.5907,
+      "plume_area_px": 2160,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 343,
+      "source_frame": 343,
+      "time_s": 11.6244,
+      "plume_area_px": 3864,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 344,
+      "source_frame": 344,
+      "time_s": 11.6582,
+      "plume_area_px": 3632,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 345,
+      "source_frame": 345,
+      "time_s": 11.692,
+      "plume_area_px": 3621,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 346,
+      "source_frame": 346,
+      "time_s": 11.7257,
+      "plume_area_px": 3821,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 347,
+      "source_frame": 347,
+      "time_s": 11.7595,
+      "plume_area_px": 2732,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 348,
+      "source_frame": 348,
+      "time_s": 11.7932,
+      "plume_area_px": 3824,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 349,
+      "source_frame": 349,
+      "time_s": 11.827,
+      "plume_area_px": 2610,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 350,
+      "source_frame": 350,
+      "time_s": 11.8607,
+      "plume_area_px": 3394,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 351,
+      "source_frame": 351,
+      "time_s": 11.8945,
+      "plume_area_px": 3231,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 352,
+      "source_frame": 352,
+      "time_s": 11.9282,
+      "plume_area_px": 1790,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 353,
+      "source_frame": 353,
+      "time_s": 11.962,
+      "plume_area_px": 1824,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 354,
+      "source_frame": 354,
+      "time_s": 11.9958,
+      "plume_area_px": 2746,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 355,
+      "source_frame": 355,
+      "time_s": 12.0295,
+      "plume_area_px": 2063,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 356,
+      "source_frame": 356,
+      "time_s": 12.0633,
+      "plume_area_px": 3311,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 357,
+      "source_frame": 357,
+      "time_s": 12.097,
+      "plume_area_px": 3936,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 358,
+      "source_frame": 358,
+      "time_s": 12.1308,
+      "plume_area_px": 4947,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 359,
+      "source_frame": 359,
+      "time_s": 12.1645,
+      "plume_area_px": 5468,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 360,
+      "source_frame": 360,
+      "time_s": 12.1983,
+      "plume_area_px": 7897,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 361,
+      "source_frame": 361,
+      "time_s": 12.2321,
+      "plume_area_px": 9679,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 362,
+      "source_frame": 362,
+      "time_s": 12.2658,
+      "plume_area_px": 11044,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 363,
+      "source_frame": 363,
+      "time_s": 12.2996,
+      "plume_area_px": 7810,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 364,
+      "source_frame": 364,
+      "time_s": 12.3333,
+      "plume_area_px": 8106,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 365,
+      "source_frame": 365,
+      "time_s": 12.3671,
+      "plume_area_px": 9801,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 366,
+      "source_frame": 366,
+      "time_s": 12.4008,
+      "plume_area_px": 13453,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 367,
+      "source_frame": 367,
+      "time_s": 12.4346,
+      "plume_area_px": 13894,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 368,
+      "source_frame": 368,
+      "time_s": 12.4684,
+      "plume_area_px": 14782,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 369,
+      "source_frame": 369,
+      "time_s": 12.5021,
+      "plume_area_px": 15238,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 370,
+      "source_frame": 370,
+      "time_s": 12.5359,
+      "plume_area_px": 15308,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 371,
+      "source_frame": 371,
+      "time_s": 12.5696,
+      "plume_area_px": 15649,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 372,
+      "source_frame": 372,
+      "time_s": 12.6034,
+      "plume_area_px": 21118,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 373,
+      "source_frame": 373,
+      "time_s": 12.6371,
+      "plume_area_px": 21971,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 374,
+      "source_frame": 374,
+      "time_s": 12.6709,
+      "plume_area_px": 23100,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 375,
+      "source_frame": 375,
+      "time_s": 12.7046,
+      "plume_area_px": 24329,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 376,
+      "source_frame": 376,
+      "time_s": 12.7384,
+      "plume_area_px": 25938,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 377,
+      "source_frame": 377,
+      "time_s": 12.7722,
+      "plume_area_px": 25691,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 378,
+      "source_frame": 378,
+      "time_s": 12.8059,
+      "plume_area_px": 30820,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 379,
+      "source_frame": 379,
+      "time_s": 12.8397,
+      "plume_area_px": 32030,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 380,
+      "source_frame": 380,
+      "time_s": 12.8734,
+      "plume_area_px": 31777,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -43.83221194562562,
+      "camera_shift_px": [
+        0.01,
+        0.16
+      ]
+    },
+    {
+      "frame": 381,
+      "source_frame": 381,
+      "time_s": 12.9072,
+      "plume_area_px": 37381,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 382,
+      "source_frame": 382,
+      "time_s": 12.9409,
+      "plume_area_px": 39780,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 383,
+      "source_frame": 383,
+      "time_s": 12.9747,
+      "plume_area_px": 42902,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 384,
+      "source_frame": 384,
+      "time_s": 13.0085,
+      "plume_area_px": 46095,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 385,
+      "source_frame": 385,
+      "time_s": 13.0422,
+      "plume_area_px": 50838,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 386,
+      "source_frame": 386,
+      "time_s": 13.076,
+      "plume_area_px": 55426,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 387,
+      "source_frame": 387,
+      "time_s": 13.1097,
+      "plume_area_px": 59046,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 388,
+      "source_frame": 388,
+      "time_s": 13.1435,
+      "plume_area_px": 62732,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -16.51304250465501,
+      "camera_shift_px": [
+        0.88,
+        0.18
+      ]
+    },
+    {
+      "frame": 389,
+      "source_frame": 389,
+      "time_s": 13.1772,
+      "plume_area_px": 65023,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 390,
+      "source_frame": 390,
+      "time_s": 13.211,
+      "plume_area_px": 68009,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 391,
+      "source_frame": 391,
+      "time_s": 13.2447,
+      "plume_area_px": 71648,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 392,
+      "source_frame": 392,
+      "time_s": 13.2785,
+      "plume_area_px": 74708,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 393,
+      "source_frame": 393,
+      "time_s": 13.3123,
+      "plume_area_px": 78624,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 394,
+      "source_frame": 394,
+      "time_s": 13.346,
+      "plume_area_px": 81566,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 395,
+      "source_frame": 395,
+      "time_s": 13.3798,
+      "plume_area_px": 86971,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 396,
+      "source_frame": 396,
+      "time_s": 13.4135,
+      "plume_area_px": 86815,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -5.032762096679814,
+      "camera_shift_px": [
+        -0.0,
+        0.05
+      ]
+    },
+    {
+      "frame": 397,
+      "source_frame": 397,
+      "time_s": 13.4473,
+      "plume_area_px": 97326,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 398,
+      "source_frame": 398,
+      "time_s": 13.481,
+      "plume_area_px": 102162,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 399,
+      "source_frame": 399,
+      "time_s": 13.5148,
+      "plume_area_px": 106361,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 400,
+      "source_frame": 400,
+      "time_s": 13.5486,
+      "plume_area_px": 111646,
+      "k_over_u_px": 8.951645233135485,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8609756752601245,
+      "growth_exponent_p": 0.6986333894490248,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 401,
+      "source_frame": 401,
+      "time_s": 13.5823,
+      "plume_area_px": 114790,
+      "k_over_u_px": 8.731122247583489,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.863688488283681,
+      "growth_exponent_p": 0.6868565000780681,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 402,
+      "source_frame": 402,
+      "time_s": 13.6161,
+      "plume_area_px": 116840,
+      "k_over_u_px": 8.821601946958586,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8637883676727484,
+      "growth_exponent_p": 0.7045320725348199,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 403,
+      "source_frame": 403,
+      "time_s": 13.6498,
+      "plume_area_px": 119375,
+      "k_over_u_px": 8.842593750412542,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8691767198050406,
+      "growth_exponent_p": 0.6911017689835078,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 404,
+      "source_frame": 404,
+      "time_s": 13.6836,
+      "plume_area_px": 122203,
+      "k_over_u_px": 9.84777983354806,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8895555996653428,
+      "growth_exponent_p": 0.7170279391740334,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 26,
+      "u_px_s": -1.4440883186332987,
+      "camera_shift_px": [
+        0.89,
+        -0.9
+      ]
+    },
+    {
+      "frame": 405,
+      "source_frame": 405,
+      "time_s": 13.7173,
+      "plume_area_px": 123260,
+      "k_over_u_px": 9.687205865966604,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8926124465239675,
+      "growth_exponent_p": 0.7203739055648312,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 406,
+      "source_frame": 406,
+      "time_s": 13.7511,
+      "plume_area_px": 124644,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 407,
+      "source_frame": 407,
+      "time_s": 13.7849,
+      "plume_area_px": 126104,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 408,
+      "source_frame": 408,
+      "time_s": 13.8186,
+      "plume_area_px": 128057,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 409,
+      "source_frame": 409,
+      "time_s": 13.8524,
+      "plume_area_px": 129711,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 410,
+      "source_frame": 410,
+      "time_s": 13.8861,
+      "plume_area_px": 131652,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 411,
+      "source_frame": 411,
+      "time_s": 13.9199,
+      "plume_area_px": 132857,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 412,
+      "source_frame": 412,
+      "time_s": 13.9536,
+      "plume_area_px": 132926,
+      "error": "seções válidas insuficientes para o ajuste",
+      "u_px_s": -3.2551110986487126,
+      "camera_shift_px": [
+        -0.1,
+        0.78
+      ]
+    },
+    {
+      "frame": 413,
+      "source_frame": 413,
+      "time_s": 13.9874,
+      "plume_area_px": 133561,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 414,
+      "source_frame": 414,
+      "time_s": 14.0211,
+      "plume_area_px": 135192,
+      "k_over_u_px": 10.860988465026029,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.910543746268512,
+      "growth_exponent_p": 0.7303828654873123,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 415,
+      "source_frame": 415,
+      "time_s": 14.0549,
+      "plume_area_px": 136571,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 416,
+      "source_frame": 416,
+      "time_s": 14.0887,
+      "plume_area_px": 137273,
+      "k_over_u_px": 10.715440118601578,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9110958263309287,
+      "growth_exponent_p": 0.7332799673771028,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 417,
+      "source_frame": 417,
+      "time_s": 14.1224,
+      "plume_area_px": 137229,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 418,
+      "source_frame": 418,
+      "time_s": 14.1562,
+      "plume_area_px": 137295,
+      "k_over_u_px": 11.079650626966304,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8965842153413262,
+      "growth_exponent_p": 0.7373524098826109,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 419,
+      "source_frame": 419,
+      "time_s": 14.1899,
+      "plume_area_px": 137953,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 420,
+      "source_frame": 420,
+      "time_s": 14.2237,
+      "plume_area_px": 140000,
+      "k_over_u_px": 12.78216875586089,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.872733243041067,
+      "growth_exponent_p": 0.7929690144688326,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27,
+      "u_px_s": -20.545293767622578,
+      "camera_shift_px": [
+        -10.82,
+        -1.86
+      ]
+    },
+    {
+      "frame": 421,
+      "source_frame": 421,
+      "time_s": 14.2574,
+      "plume_area_px": 140031,
+      "k_over_u_px": 12.70340920085105,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8787506526576029,
+      "growth_exponent_p": 0.7814164554479687,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 422,
+      "source_frame": 422,
+      "time_s": 14.2912,
+      "plume_area_px": 140105,
+      "k_over_u_px": 12.557694903774541,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8858814966219226,
+      "growth_exponent_p": 0.7881677446125727,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 423,
+      "source_frame": 423,
+      "time_s": 14.325,
+      "plume_area_px": 140845,
+      "k_over_u_px": 12.378410341686918,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8887395390284586,
+      "growth_exponent_p": 0.7920356839886499,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 424,
+      "source_frame": 424,
+      "time_s": 14.3587,
+      "plume_area_px": 141588,
+      "k_over_u_px": 13.285980131800727,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8931142985861241,
+      "growth_exponent_p": 0.7978005076092118,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 425,
+      "source_frame": 425,
+      "time_s": 14.3925,
+      "plume_area_px": 143120,
+      "k_over_u_px": 12.718740560741617,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9105050773135142,
+      "growth_exponent_p": 0.7918774868420596,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 426,
+      "source_frame": 426,
+      "time_s": 14.4262,
+      "plume_area_px": 144411,
+      "k_over_u_px": 12.699243670775724,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9150539766335661,
+      "growth_exponent_p": 0.7877972260270537,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 427,
+      "source_frame": 427,
+      "time_s": 14.46,
+      "plume_area_px": 145731,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 428,
+      "source_frame": 428,
+      "time_s": 14.4937,
+      "plume_area_px": 149279,
+      "k_over_u_px": 13.141721183097152,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8886990871041838,
+      "growth_exponent_p": 0.7862701861246019,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -7.178907087256681,
+      "camera_shift_px": [
+        -0.82,
+        -0.12
+      ]
+    },
+    {
+      "frame": 429,
+      "source_frame": 429,
+      "time_s": 14.5275,
+      "plume_area_px": 152194,
+      "k_over_u_px": 11.775043480600662,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9216800375806028,
+      "growth_exponent_p": 0.7572234857989824,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 430,
+      "source_frame": 430,
+      "time_s": 14.5612,
+      "plume_area_px": 155728,
+      "k_over_u_px": 10.669768322829249,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9463296718113364,
+      "growth_exponent_p": 0.7551367288293286,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 431,
+      "source_frame": 431,
+      "time_s": 14.595,
+      "plume_area_px": 157168,
+      "k_over_u_px": 11.399960642322982,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9140019475240311,
+      "growth_exponent_p": 0.7614298480022573,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 432,
+      "source_frame": 432,
+      "time_s": 14.6288,
+      "plume_area_px": 159399,
+      "k_over_u_px": 11.557169889492485,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.87500885079429,
+      "growth_exponent_p": 0.7377837606191688,
+      "sections_used": 19,
+      "sections_total": 40,
+      "sections_truncated": 21
+    },
+    {
+      "frame": 433,
+      "source_frame": 433,
+      "time_s": 14.6625,
+      "plume_area_px": 160038,
+      "k_over_u_px": 9.987188619185755,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9260737095152055,
+      "growth_exponent_p": 0.75281088174657,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 434,
+      "source_frame": 434,
+      "time_s": 14.6963,
+      "plume_area_px": 162091,
+      "k_over_u_px": 9.720049303960126,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8982131277837073,
+      "growth_exponent_p": 0.7183703955630056,
+      "sections_used": 18,
+      "sections_total": 40,
+      "sections_truncated": 22
+    },
+    {
+      "frame": 435,
+      "source_frame": 435,
+      "time_s": 14.73,
+      "plume_area_px": 162136,
+      "k_over_u_px": 9.560484710241905,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9145318557999558,
+      "growth_exponent_p": 0.7401507221826018,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 436,
+      "source_frame": 436,
+      "time_s": 14.7638,
+      "plume_area_px": 161945,
+      "k_over_u_px": 9.62892059677413,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9160870071186831,
+      "growth_exponent_p": 0.7411857736204718,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": 3.103357430761589,
+      "camera_shift_px": [
+        0.88,
+        1.07
+      ]
+    },
+    {
+      "frame": 437,
+      "source_frame": 437,
+      "time_s": 14.7975,
+      "plume_area_px": 161274,
+      "k_over_u_px": 9.866953901234588,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9177739610128717,
+      "growth_exponent_p": 0.7394488554695126,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 438,
+      "source_frame": 438,
+      "time_s": 14.8313,
+      "plume_area_px": 160507,
+      "k_over_u_px": 10.069149167035015,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9194450967794867,
+      "growth_exponent_p": 0.7476525809788273,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 439,
+      "source_frame": 439,
+      "time_s": 14.8651,
+      "plume_area_px": 159832,
+      "k_over_u_px": 10.38637942257385,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9252209825567981,
+      "growth_exponent_p": 0.7458088360413376,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 440,
+      "source_frame": 440,
+      "time_s": 14.8988,
+      "plume_area_px": 159202,
+      "k_over_u_px": 10.642477041270133,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9298895755814203,
+      "growth_exponent_p": 0.7510562165273603,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 441,
+      "source_frame": 441,
+      "time_s": 14.9326,
+      "plume_area_px": 158912,
+      "k_over_u_px": 10.761192568789374,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9292784204114173,
+      "growth_exponent_p": 0.7447213533232016,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25
+    },
+    {
+      "frame": 442,
+      "source_frame": 442,
+      "time_s": 14.9663,
+      "plume_area_px": 158162,
+      "k_over_u_px": 11.739879204117463,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9329316271399802,
+      "growth_exponent_p": 0.7558748704541569,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 443,
+      "source_frame": 443,
+      "time_s": 15.0001,
+      "plume_area_px": 157921,
+      "k_over_u_px": 11.939062016035951,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.93343745784365,
+      "growth_exponent_p": 0.7589316123627055,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 444,
+      "source_frame": 444,
+      "time_s": 15.0338,
+      "plume_area_px": 157613,
+      "k_over_u_px": 11.947430601518036,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9346271815728389,
+      "growth_exponent_p": 0.7675415992115385,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24,
+      "u_px_s": 1.1028166491313778,
+      "camera_shift_px": [
+        3.74,
+        -6.72
+      ]
+    },
+    {
+      "frame": 445,
+      "source_frame": 445,
+      "time_s": 15.0676,
+      "plume_area_px": 157072,
+      "k_over_u_px": 12.056981104258876,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9367984646445928,
+      "growth_exponent_p": 0.7735173861827316,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 446,
+      "source_frame": 446,
+      "time_s": 15.1014,
+      "plume_area_px": 156629,
+      "k_over_u_px": 12.087683828408418,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9286467364427893,
+      "growth_exponent_p": 0.7742869137864976,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 447,
+      "source_frame": 447,
+      "time_s": 15.1351,
+      "plume_area_px": 156714,
+      "k_over_u_px": 12.206121671714753,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9303307190958447,
+      "growth_exponent_p": 0.7637585400768918,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 448,
+      "source_frame": 448,
+      "time_s": 15.1689,
+      "plume_area_px": 155845,
+      "k_over_u_px": 12.13610405198003,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9346662128350058,
+      "growth_exponent_p": 0.7674050027053274,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 449,
+      "source_frame": 449,
+      "time_s": 15.2026,
+      "plume_area_px": 155437,
+      "k_over_u_px": 12.578184958807931,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9297573731634701,
+      "growth_exponent_p": 0.7646077128651337,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 450,
+      "source_frame": 450,
+      "time_s": 15.2364,
+      "plume_area_px": 154534,
+      "k_over_u_px": 12.716837682810773,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9306683410793841,
+      "growth_exponent_p": 0.7650851678928596,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 451,
+      "source_frame": 451,
+      "time_s": 15.2701,
+      "plume_area_px": 152945,
+      "k_over_u_px": 12.856400293327992,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9269962015038353,
+      "growth_exponent_p": 0.7652538486578027,
+      "sections_used": 16,
+      "sections_total": 40,
+      "sections_truncated": 24
+    },
+    {
+      "frame": 452,
+      "source_frame": 452,
+      "time_s": 15.3039,
+      "plume_area_px": 147558,
+      "k_over_u_px": 13.940100496223993,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8814432309712161,
+      "growth_exponent_p": 0.7899413526437536,
+      "sections_used": 15,
+      "sections_total": 40,
+      "sections_truncated": 25,
+      "u_px_s": -3.8115309912036084,
+      "camera_shift_px": [
+        0.02,
+        0.05
+      ]
+    },
+    {
+      "frame": 453,
+      "source_frame": 453,
+      "time_s": 15.3376,
+      "plume_area_px": 143731,
+      "k_over_u_px": 13.304942413008988,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8946688998128354,
+      "growth_exponent_p": 0.7747097517563569,
+      "sections_used": 14,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 454,
+      "source_frame": 454,
+      "time_s": 15.3714,
+      "plume_area_px": 140871,
+      "k_over_u_px": 12.414965502763634,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8862149308826507,
+      "growth_exponent_p": 0.7617419154527856,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 455,
+      "source_frame": 455,
+      "time_s": 15.4052,
+      "plume_area_px": 141409,
+      "k_over_u_px": 12.407533027826076,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8861356677874929,
+      "growth_exponent_p": 0.7607557998703038,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 456,
+      "source_frame": 456,
+      "time_s": 15.4389,
+      "plume_area_px": 142071,
+      "k_over_u_px": 12.381820871847685,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8916719440005475,
+      "growth_exponent_p": 0.7694057552249481,
+      "sections_used": 13,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 457,
+      "source_frame": 457,
+      "time_s": 15.4727,
+      "plume_area_px": 141220,
+      "k_over_u_px": 10.925554877798145,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9190305387370079,
+      "growth_exponent_p": 0.7521410192388959,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 458,
+      "source_frame": 458,
+      "time_s": 15.5064,
+      "plume_area_px": 140778,
+      "k_over_u_px": 11.09034525813165,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9236217588775943,
+      "growth_exponent_p": 0.750746920807097,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 28
+    },
+    {
+      "frame": 459,
+      "source_frame": 459,
+      "time_s": 15.5402,
+      "plume_area_px": 140713,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 460,
+      "source_frame": 460,
+      "time_s": 15.5739,
+      "plume_area_px": 140741,
+      "k_over_u_px": 11.348523230660003,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9155369061317821,
+      "growth_exponent_p": 0.7597899922238631,
+      "sections_used": 12,
+      "sections_total": 40,
+      "sections_truncated": 27,
+      "u_px_s": 14.837843812639223,
+      "camera_shift_px": [
+        0.01,
+        0.96
+      ]
+    },
+    {
+      "frame": 461,
+      "source_frame": 461,
+      "time_s": 15.6077,
+      "plume_area_px": 138834,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 462,
+      "source_frame": 462,
+      "time_s": 15.6415,
+      "plume_area_px": 136911,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 463,
+      "source_frame": 463,
+      "time_s": 15.6752,
+      "plume_area_px": 132875,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 464,
+      "source_frame": 464,
+      "time_s": 15.709,
+      "plume_area_px": 128313,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 465,
+      "source_frame": 465,
+      "time_s": 15.7427,
+      "plume_area_px": 125053,
+      "k_over_u_px": 9.830496940976861,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9037908849868309,
+      "growth_exponent_p": 0.7052646867966021,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 466,
+      "source_frame": 466,
+      "time_s": 15.7765,
+      "plume_area_px": 123913,
+      "k_over_u_px": 10.1650135581697,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9059759855861212,
+      "growth_exponent_p": 0.7073709331843532,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 467,
+      "source_frame": 467,
+      "time_s": 15.8102,
+      "plume_area_px": 122451,
+      "k_over_u_px": 9.929981785691139,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.9020537034861567,
+      "growth_exponent_p": 0.6876792961066677,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 468,
+      "source_frame": 468,
+      "time_s": 15.844,
+      "plume_area_px": 121269,
+      "k_over_u_px": 9.837541497037552,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8953854714016777,
+      "growth_exponent_p": 0.6680594717203839,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26,
+      "u_px_s": 9.799487717919783,
+      "camera_shift_px": [
+        0.5,
+        1.67
+      ]
+    },
+    {
+      "frame": 469,
+      "source_frame": 469,
+      "time_s": 15.8777,
+      "plume_area_px": 120830,
+      "k_over_u_px": 9.813955510303238,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8868147186697932,
+      "growth_exponent_p": 0.6796457277204891,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 470,
+      "source_frame": 470,
+      "time_s": 15.9115,
+      "plume_area_px": 120638,
+      "k_over_u_px": 9.733915795953873,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8885291186763492,
+      "growth_exponent_p": 0.682086425179997,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 471,
+      "source_frame": 471,
+      "time_s": 15.9453,
+      "plume_area_px": 120440,
+      "k_over_u_px": 9.72903138709962,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8881774400035761,
+      "growth_exponent_p": 0.6740876902487448,
+      "sections_used": 11,
+      "sections_total": 40,
+      "sections_truncated": 26
+    },
+    {
+      "frame": 472,
+      "source_frame": 472,
+      "time_s": 15.979,
+      "plume_area_px": 119308,
+      "k_over_u_px": 9.513485897299239,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8525267684310648,
+      "growth_exponent_p": 0.6630344568593031,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 473,
+      "source_frame": 473,
+      "time_s": 16.0128,
+      "plume_area_px": 117555,
+      "k_over_u_px": 9.613432502057016,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8579390424231322,
+      "growth_exponent_p": 0.6775793618527519,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 27
+    },
+    {
+      "frame": 474,
+      "source_frame": 474,
+      "time_s": 16.0465,
+      "plume_area_px": 115734,
+      "k_over_u_px": 9.842001432933463,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8662936136398727,
+      "growth_exponent_p": 0.6967644960747906,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 30
+    },
+    {
+      "frame": 475,
+      "source_frame": 475,
+      "time_s": 16.0803,
+      "plume_area_px": 115643,
+      "k_over_u_px": 9.409091965692905,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8378235283407927,
+      "growth_exponent_p": 0.6934831490228338,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 29
+    },
+    {
+      "frame": 476,
+      "source_frame": 476,
+      "time_s": 16.114,
+      "plume_area_px": 114736,
+      "k_over_u_px": 9.485270734422256,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8464494602957655,
+      "growth_exponent_p": 0.6923064919465404,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 29,
+      "u_px_s": 27.599858518262483,
+      "camera_shift_px": [
+        14.97,
+        -0.11
+      ]
+    },
+    {
+      "frame": 477,
+      "source_frame": 477,
+      "time_s": 16.1478,
+      "plume_area_px": 114443,
+      "k_over_u_px": 9.74909912666548,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.863954994714833,
+      "growth_exponent_p": 0.6933352420845823,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 29
+    },
+    {
+      "frame": 478,
+      "source_frame": 478,
+      "time_s": 16.1816,
+      "plume_area_px": 114702,
+      "k_over_u_px": 9.864926362036874,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.8721038283350164,
+      "growth_exponent_p": 0.6906923356553966,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 29
+    },
+    {
+      "frame": 479,
+      "source_frame": 479,
+      "time_s": 16.2153,
+      "plume_area_px": 114755,
+      "k_over_u_px": 9.894711173678397,
+      "sigma0_px": 0.0,
+      "fit_r2": 0.874605230625235,
+      "growth_exponent_p": 0.6803298150728466,
+      "sections_used": 10,
+      "sections_total": 40,
+      "sections_truncated": 30
+    },
+    {
+      "frame": 480,
+      "source_frame": 480,
+      "time_s": 16.2491,
+      "plume_area_px": 116020,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 481,
+      "source_frame": 481,
+      "time_s": 16.2828,
+      "plume_area_px": 113775,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 482,
+      "source_frame": 482,
+      "time_s": 16.3166,
+      "plume_area_px": 113931,
+      "error": "seções válidas insuficientes para o ajuste"
+    },
+    {
+      "frame": 483,
+      "source_frame": 483,
+      "time_s": 16.3503,
+      "plume_area_px": 113807,
+      "error": "seções válidas insuficientes para o ajuste"
+    }
+  ]
+}

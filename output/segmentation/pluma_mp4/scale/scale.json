@@ -1,0 +1,178 @@
+{
+  "source": "pluma.mp4",
+  "width": 720,
+  "height": 1292,
+  "focal_fallback": {
+    "focal_35mm": 26.0,
+    "source": "padrão (celular)",
+    "focal_px": 888.7441658938675
+  },
+  "scale_m_per_px": null,
+  "plume_distance_m": null,
+  "plume_distance_min_m": 197.49870353197053,
+  "method": null,
+  "frames_with_scale": 0,
+  "frames": [
+    {
+      "label": "quadro 0",
+      "camera": null,
+      "plume_foot_xy": [
+        365.54545454545456,
+        707.0
+      ],
+      "focal_px_used": 888.7441658938675,
+      "plume_object": {
+        "id": 8,
+        "prompt": "building",
+        "box_xyxy": [
+          350,
+          700,
+          482,
+          743
+        ],
+        "gap_to_plume_px": 2.8284271247461903,
+        "height_m": [
+          10.0,
+          6.0,
+          15.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": false,
+        "scale_m_per_px": 0.22727272727272727,
+        "distance_m": 201.98731043042443,
+        "distance_m_ci90": [
+          121.19238625825464,
+          302.9809656456366
+        ]
+      },
+      "plume_distance_min_m": 201.98731043042443,
+      "method": null,
+      "scale_m_per_px": null,
+      "note": "escala indeterminada. A construção 'building' [350, 700, 482, 743] encosta na base da pluma: se ela for a fonte, a pluma está a ~202 m (0.227 m/px) — confirme com --plume-object-is-source ou informe --plume-object-height. Se ela só esconde a base, essa é a distância mínima."
+    },
+    {
+      "label": "quadro 121",
+      "camera": null,
+      "plume_foot_xy": [
+        715.9230769230769,
+        340.0
+      ],
+      "focal_px_used": 888.7441658938675,
+      "plume_object": {
+        "id": 6,
+        "prompt": "building",
+        "box_xyxy": [
+          288,
+          740,
+          426,
+          784
+        ],
+        "gap_to_plume_px": 3.1622776601683795,
+        "height_m": [
+          10.0,
+          6.0,
+          15.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": false,
+        "scale_m_per_px": 0.2222222222222222,
+        "distance_m": 197.49870353197053,
+        "distance_m_ci90": [
+          118.49922211918233,
+          296.24805529795583
+        ]
+      },
+      "plume_distance_min_m": 197.49870353197053,
+      "method": null,
+      "scale_m_per_px": null,
+      "note": "escala indeterminada. A construção 'building' [288, 740, 426, 784] encosta na base da pluma: se ela for a fonte, a pluma está a ~197 m (0.222 m/px) — confirme com --plume-object-is-source ou informe --plume-object-height. Se ela só esconde a base, essa é a distância mínima."
+    },
+    {
+      "label": "quadro 242",
+      "camera": null,
+      "plume_foot_xy": [
+        715.25,
+        430.0
+      ],
+      "focal_px_used": 888.7441658938675,
+      "plume_object": {
+        "id": 4,
+        "prompt": "building",
+        "box_xyxy": [
+          276,
+          776,
+          396,
+          820
+        ],
+        "gap_to_plume_px": 4.0,
+        "height_m": [
+          10.0,
+          6.0,
+          15.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": false,
+        "scale_m_per_px": 0.2222222222222222,
+        "distance_m": 197.49870353197053,
+        "distance_m_ci90": [
+          118.49922211918233,
+          296.24805529795583
+        ]
+      },
+      "plume_distance_min_m": 197.49870353197053,
+      "method": null,
+      "scale_m_per_px": null,
+      "note": "escala indeterminada. A construção 'building' [276, 776, 396, 820] encosta na base da pluma: se ela for a fonte, a pluma está a ~197 m (0.222 m/px) — confirme com --plume-object-is-source ou informe --plume-object-height. Se ela só esconde a base, essa é a distância mínima."
+    },
+    {
+      "label": "quadro 362",
+      "camera": null,
+      "plume_foot_xy": [
+        688.0729166666666,
+        195.0
+      ],
+      "focal_px_used": 888.7441658938675,
+      "method": null,
+      "scale_m_per_px": null,
+      "note": "escala indeterminada: o pé da pluma está escondido ou acima do horizonte. Informe --distance, GPS (--camera-latlon/--source-latlon), --plume-base ou --scale."
+    },
+    {
+      "label": "quadro 483",
+      "camera": null,
+      "plume_foot_xy": [
+        697.9733333333334,
+        430.0
+      ],
+      "focal_px_used": 888.7441658938675,
+      "plume_object": {
+        "id": 3,
+        "prompt": "building",
+        "box_xyxy": [
+          256,
+          892,
+          481,
+          1089
+        ],
+        "gap_to_plume_px": 4.47213595499958,
+        "height_m": [
+          10.0,
+          6.0,
+          15.0
+        ],
+        "height_source": "típica (suposição)",
+        "confirmed_as_source": false,
+        "scale_m_per_px": 0.050505050505050504,
+        "distance_m": 44.88606898453876,
+        "distance_m_ci90": [
+          26.931641390723257,
+          67.32910347680814
+        ]
+      },
+      "plume_distance_min_m": 44.88606898453876,
+      "method": null,
+      "scale_m_per_px": null,
+      "note": "escala indeterminada. A construção 'building' [256, 892, 481, 1089] encosta na base da pluma: se ela for a fonte, a pluma está a ~45 m (0.0505 m/px) — confirme com --plume-object-is-source ou informe --plume-object-height. Se ela só esconde a base, essa é a distância mínima."
+    }
+  ],
+  "note": "escala indeterminada. A construção 'building' [350, 700, 482, 743] encosta na base da pluma: se ela for a fonte, a pluma está a ~202 m (0.227 m/px) — confirme com --plume-object-is-source ou informe --plume-object-height. Se ela só esconde a base, essa é a distância mínima."
+}

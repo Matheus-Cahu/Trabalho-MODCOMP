@@ -1,0 +1,607 @@
+{
+  "width": 1200,
+  "height": 1600,
+  "image": "pluma.jpeg",
+  "objects": [
+    {
+      "id": 0,
+      "kind": "object",
+      "prompt": "truck",
+      "score": 0.9492,
+      "box_xyxy": [
+        412,
+        695,
+        528,
+        827
+      ],
+      "height_px": 133,
+      "width_px": 117,
+      "foot_xy": [
+        470.0,
+        827
+      ],
+      "area_px": 12966,
+      "touches_border": false
+    },
+    {
+      "id": 1,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.8867,
+      "box_xyxy": [
+        942,
+        800,
+        1041,
+        843
+      ],
+      "height_px": 44,
+      "width_px": 100,
+      "foot_xy": [
+        991.5,
+        843
+      ],
+      "area_px": 3022,
+      "touches_border": false
+    },
+    {
+      "id": 2,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.8789,
+      "box_xyxy": [
+        758,
+        789,
+        824,
+        819
+      ],
+      "height_px": 31,
+      "width_px": 67,
+      "foot_xy": [
+        791.0,
+        819
+      ],
+      "area_px": 1492,
+      "touches_border": false
+    },
+    {
+      "id": 3,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.8477,
+      "box_xyxy": [
+        271,
+        761,
+        299,
+        782
+      ],
+      "height_px": 22,
+      "width_px": 29,
+      "foot_xy": [
+        285.0,
+        782
+      ],
+      "area_px": 503,
+      "touches_border": false
+    },
+    {
+      "id": 4,
+      "kind": "object",
+      "prompt": "truck",
+      "score": 0.8438,
+      "box_xyxy": [
+        346,
+        739,
+        374,
+        777
+      ],
+      "height_px": 39,
+      "width_px": 29,
+      "foot_xy": [
+        360.0,
+        777
+      ],
+      "area_px": 994,
+      "touches_border": false
+    },
+    {
+      "id": 5,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.8359,
+      "box_xyxy": [
+        0,
+        760,
+        137,
+        907
+      ],
+      "height_px": 148,
+      "width_px": 138,
+      "foot_xy": [
+        68.5,
+        907
+      ],
+      "area_px": 15997,
+      "touches_border": true
+    },
+    {
+      "id": 6,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.7148,
+      "box_xyxy": [
+        254,
+        761,
+        270,
+        771
+      ],
+      "height_px": 11,
+      "width_px": 17,
+      "foot_xy": [
+        262.0,
+        771
+      ],
+      "area_px": 178,
+      "touches_border": false
+    },
+    {
+      "id": 7,
+      "kind": "object",
+      "prompt": "truck",
+      "score": 0.6953,
+      "box_xyxy": [
+        679,
+        773,
+        724,
+        809
+      ],
+      "height_px": 37,
+      "width_px": 46,
+      "foot_xy": [
+        701.5,
+        809
+      ],
+      "area_px": 1174,
+      "touches_border": false
+    },
+    {
+      "id": 8,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.6875,
+      "box_xyxy": [
+        295,
+        761,
+        307,
+        777
+      ],
+      "height_px": 17,
+      "width_px": 13,
+      "foot_xy": [
+        301.0,
+        777
+      ],
+      "area_px": 173,
+      "touches_border": false
+    },
+    {
+      "id": 9,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.6602,
+      "box_xyxy": [
+        233,
+        756,
+        248,
+        766
+      ],
+      "height_px": 11,
+      "width_px": 16,
+      "foot_xy": [
+        240.5,
+        766
+      ],
+      "area_px": 143,
+      "touches_border": false
+    },
+    {
+      "id": 10,
+      "kind": "object",
+      "prompt": "truck",
+      "score": 0.6484,
+      "box_xyxy": [
+        663,
+        766,
+        699,
+        799
+      ],
+      "height_px": 34,
+      "width_px": 37,
+      "foot_xy": [
+        681.0,
+        799
+      ],
+      "area_px": 816,
+      "touches_border": false
+    },
+    {
+      "id": 11,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.6328,
+      "box_xyxy": [
+        204,
+        756,
+        216,
+        766
+      ],
+      "height_px": 11,
+      "width_px": 13,
+      "foot_xy": [
+        210.0,
+        766
+      ],
+      "area_px": 110,
+      "touches_border": false
+    },
+    {
+      "id": 12,
+      "kind": "object",
+      "prompt": "truck",
+      "score": 0.625,
+      "box_xyxy": [
+        525,
+        761,
+        553,
+        782
+      ],
+      "height_px": 22,
+      "width_px": 29,
+      "foot_xy": [
+        539.0,
+        782
+      ],
+      "area_px": 629,
+      "touches_border": false
+    },
+    {
+      "id": 13,
+      "kind": "object",
+      "prompt": "truck",
+      "score": 0.6094,
+      "box_xyxy": [
+        308,
+        750,
+        328,
+        777
+      ],
+      "height_px": 28,
+      "width_px": 21,
+      "foot_xy": [
+        318.0,
+        777
+      ],
+      "area_px": 545,
+      "touches_border": false
+    },
+    {
+      "id": 14,
+      "kind": "object",
+      "prompt": "car",
+      "score": 0.5469,
+      "box_xyxy": [
+        1183,
+        839,
+        1199,
+        860
+      ],
+      "height_px": 22,
+      "width_px": 17,
+      "foot_xy": [
+        1191.0,
+        860
+      ],
+      "area_px": 323,
+      "touches_border": true
+    },
+    {
+      "id": 15,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.957,
+      "box_xyxy": [
+        588,
+        966,
+        774,
+        1099
+      ],
+      "height_px": 134,
+      "width_px": 187,
+      "foot_xy": [
+        681.0,
+        1099
+      ],
+      "area_px": 4792,
+      "touches_border": false
+    },
+    {
+      "id": 16,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.9453,
+      "box_xyxy": [
+        0,
+        956,
+        112,
+        1050
+      ],
+      "height_px": 95,
+      "width_px": 113,
+      "foot_xy": [
+        56.0,
+        1050
+      ],
+      "area_px": 2604,
+      "touches_border": true
+    },
+    {
+      "id": 17,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.8789,
+      "box_xyxy": [
+        217,
+        844,
+        252,
+        871
+      ],
+      "height_px": 28,
+      "width_px": 36,
+      "foot_xy": [
+        234.5,
+        871
+      ],
+      "area_px": 350,
+      "touches_border": false
+    },
+    {
+      "id": 18,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.8672,
+      "box_xyxy": [
+        446,
+        844,
+        478,
+        866
+      ],
+      "height_px": 23,
+      "width_px": 33,
+      "foot_xy": [
+        462.0,
+        866
+      ],
+      "area_px": 322,
+      "touches_border": false
+    },
+    {
+      "id": 19,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.8594,
+      "box_xyxy": [
+        555,
+        817,
+        1199,
+        1021
+      ],
+      "height_px": 205,
+      "width_px": 645,
+      "foot_xy": [
+        877.0,
+        1021
+      ],
+      "area_px": 6740,
+      "touches_border": true
+    },
+    {
+      "id": 20,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.6953,
+      "box_xyxy": [
+        275,
+        811,
+        291,
+        821
+      ],
+      "height_px": 11,
+      "width_px": 17,
+      "foot_xy": [
+        283.0,
+        821
+      ],
+      "area_px": 106,
+      "touches_border": false
+    },
+    {
+      "id": 21,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.5352,
+      "box_xyxy": [
+        296,
+        800,
+        307,
+        805
+      ],
+      "height_px": 6,
+      "width_px": 12,
+      "foot_xy": [
+        301.5,
+        805
+      ],
+      "area_px": 57,
+      "touches_border": false
+    },
+    {
+      "id": 22,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.5234,
+      "box_xyxy": [
+        1054,
+        951,
+        1199,
+        983
+      ],
+      "height_px": 33,
+      "width_px": 146,
+      "foot_xy": [
+        1126.5,
+        983
+      ],
+      "area_px": 1434,
+      "touches_border": true
+    },
+    {
+      "id": 23,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.4863,
+      "box_xyxy": [
+        388,
+        800,
+        403,
+        805
+      ],
+      "height_px": 6,
+      "width_px": 16,
+      "foot_xy": [
+        395.5,
+        805
+      ],
+      "area_px": 89,
+      "touches_border": false
+    },
+    {
+      "id": 24,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.4414,
+      "box_xyxy": [
+        375,
+        789,
+        386,
+        799
+      ],
+      "height_px": 11,
+      "width_px": 12,
+      "foot_xy": [
+        380.5,
+        799
+      ],
+      "area_px": 83,
+      "touches_border": false
+    },
+    {
+      "id": 25,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.4141,
+      "box_xyxy": [
+        114,
+        783,
+        270,
+        827
+      ],
+      "height_px": 45,
+      "width_px": 157,
+      "foot_xy": [
+        192.0,
+        827
+      ],
+      "area_px": 1173,
+      "touches_border": false
+    },
+    {
+      "id": 26,
+      "kind": "lane",
+      "prompt": "road marking",
+      "score": 0.4062,
+      "box_xyxy": [
+        901,
+        890,
+        1187,
+        954
+      ],
+      "height_px": 65,
+      "width_px": 287,
+      "foot_xy": [
+        1044.0,
+        954
+      ],
+      "area_px": 2440,
+      "touches_border": false
+    },
+    {
+      "id": 27,
+      "kind": "structure",
+      "prompt": "building",
+      "score": 0.8008,
+      "box_xyxy": [
+        700,
+        721,
+        794,
+        760
+      ],
+      "height_px": 40,
+      "width_px": 95,
+      "foot_xy": [
+        747.0,
+        760
+      ],
+      "area_px": 2627,
+      "touches_border": false
+    },
+    {
+      "id": 28,
+      "kind": "structure",
+      "prompt": "building",
+      "score": 0.793,
+      "box_xyxy": [
+        1079,
+        669,
+        1199,
+        765
+      ],
+      "height_px": 97,
+      "width_px": 121,
+      "foot_xy": [
+        1139.0,
+        765
+      ],
+      "area_px": 8923,
+      "touches_border": true
+    },
+    {
+      "id": 29,
+      "kind": "structure",
+      "prompt": "building",
+      "score": 0.6641,
+      "box_xyxy": [
+        1050,
+        581,
+        1082,
+        761
+      ],
+      "height_px": 181,
+      "width_px": 33,
+      "foot_xy": [
+        1066.0,
+        761
+      ],
+      "area_px": 4682,
+      "touches_border": false
+    }
+  ]
+}

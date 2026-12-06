@@ -1,0 +1,36 @@
+{
+  "image": "pluma.jpeg",
+  "width": 1200,
+  "height": 1600,
+  "num_instances": 2,
+  "plume_area_px": 311841,
+  "plume_area_pct": 16.24171875,
+  "instances": [
+    {
+      "id": 0,
+      "prompt": "smoke plume",
+      "score": 0.9062,
+      "box_xyxy": [
+        -4.7,
+        -4.7,
+        828.0,
+        708.0
+      ],
+      "area_px": 310335,
+      "area_pct": 16.16328125
+    },
+    {
+      "id": 1,
+      "prompt": "smoke plume",
+      "score": 0.6562,
+      "box_xyxy": [
+        756.0,
+        620.0,
+        828.0,
+        720.0
+      ],
+      "area_px": 5701,
+      "area_pct": 0.29692708333333334
+    }
+  ]
+}

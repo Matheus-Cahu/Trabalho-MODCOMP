@@ -1,0 +1,24 @@
+{
+  "image": "pluma.jpeg",
+  "scale_m_per_px": 0.19553339123028096,
+  "mee_m2_g": [
+    4.0,
+    3.0,
+    5.0
+  ],
+  "smoke_tone": "escura",
+  "smoke_color_rgb": [
+    0,
+    0,
+    0
+  ],
+  "saturated_frac": 0.0,
+  "tau_line_integral_px": 457.181251784657,
+  "tau_line_integral_p25_px": 395.8785355430726,
+  "tau_line_integral_p75_px": 500.86775190342803,
+  "section_cv": 0.21791962991537905,
+  "sections_used": 27,
+  "sections_total": 40,
+  "mass_per_length_kg_m": 0.02234855014208973,
+  "warnings": []
+}

@@ -1,0 +1,8 @@
+torch
+torchvision
+transformers>=5.0
+pillow
+numpy
+av
+scipy
+matplotlib
