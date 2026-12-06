@@ -32,6 +32,19 @@ Modelo físico
 Como Q deve ser constante ao longo do eixo, cada seção dá uma estimativa
 independente: a dispersão entre elas indica a consistência do resultado.
 
+Fontes do vento U (todas opcionais, em ordem de prioridade)
+-----------------------------------------------------------
+1. --wind: velocidade informada à mão (m/s), projetada com --wind-angle.
+2. --era5: dados georreferenciados do ERA5 (wind.py), interpolados no local
+   (--lat/--lon) e no horário (--era5-time) da fonte e levados à altura da
+   pluma (--plume-height) pela lei de potência ajustada entre 10 m e 100 m.
+   Com --camera-azimuth, o ângulo vento-visada sai da direção do vento do ERA5;
+   sem ele, usa-se --wind-angle.
+3. Vídeo sem --wind/--era5: U medido pelo fluxo óptico da pluma (precisa de escala).
+Sem nenhuma delas, o resultado é relativo (px). O vento do ERA5 é gravado no
+bloco "wind" do emission.json; em vídeo, "u_video_m_s" permite compará-lo com
+o U medido na imagem.
+
 Hipóteses e limitações (importantes!)
 -------------------------------------
 * Fumaça absorvente: por padrão a cor da fumaça opaca é preta (sem luz
@@ -51,6 +64,8 @@ Exemplos:
     python emission.py output/segmentation/pluma --scale 2 --wind 4 --wind-angle 70
     python emission.py output/segmentation/pluma --scale 2 --wind 4 --smoke-type carbono-negro
     python emission.py output/segmentation --scale 0.3                    # vídeo: U medido
+    # vento do ERA5 (Watts Bar, 18/01/2021 14:00 UTC, pluma a ~150 m, câmera apontando para 30°):
+    python emission.py output/segmentation/watts --era5 watts.zip --era5-time 2021-01-18T14:00Z --lat 35.6028 --lon -84.7894 --plume-height 150 --camera-azimuth 30
 """
 
 from __future__ import annotations
@@ -85,6 +100,7 @@ from diffusion import (
     iter_video_frames,
     plume_profile,
 )
+from wind import MIN_VIEW_ANGLE, angle_to_line_of_sight, era5_wind
 
 # Eficiência de extinção por massa a ~550 nm (m^2/g): (valor central, mínimo, máximo).
 # Ordens de grandeza da literatura (Reid et al. 2005; Bond & Bergstrom 2006; Hand & Malm 2007).
@@ -248,7 +264,18 @@ def warnings_for(info: dict) -> list[str]:
     return w
 
 
-def process_image(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee) -> dict:
+def add_wind(result: dict, wind: dict | None) -> None:
+    """Grava o bloco do ERA5 (opcional) e a faixa de Q que vem da incerteza do vento (Q ∝ U)."""
+    if wind is None:
+        return
+    result["wind"] = wind
+    result["warnings"] += wind["warnings"]
+    q = result.get("emission_kg_s")
+    if q is not None and wind.get("u_apparent_m_s"):
+        result["emission_kg_s_wind_range"] = [q * u / wind["u_apparent_m_s"] for u in wind["u_apparent_range_m_s"]]
+
+
+def process_image(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee, wind=None) -> dict:
     orig = Image.open(source).convert("RGB")
     image = resize_for_analysis(orig, max_side)
     factor = image.width / orig.width
@@ -266,6 +293,7 @@ def process_image(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee)
             info["tau_line_integral_p25_px"] * scale * u_ap / (mee[0] * 1000),
             info["tau_line_integral_p75_px"] * scale * u_ap / (mee[0] * 1000)]
     result["warnings"] = warnings_for(info)
+    add_wind(result, wind)
 
     out = seg_dir / "emission"
     out.mkdir(exist_ok=True)
@@ -286,8 +314,8 @@ def process_image(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee)
 
 
 def process_video(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee,
-                  stride, every, flow_dt) -> dict:
-    """Q por quadro. Sem --wind, U vem da textura da pluma (VelocityTracker, px/s);
+                  stride, every, flow_dt, wind=None) -> dict:
+    """Q por quadro. Sem --wind/--era5, U vem da textura da pluma (VelocityTracker, px/s);
     nos quadros sem medida própria usa-se a mediana de U do vídeo."""
     total, frames = iter_video_frames(seg_dir, source, stride, every, max_side)
     tracker = VelocityTracker(flow_dt)
@@ -337,6 +365,7 @@ def process_video(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee,
         "num_frames": len(rows),
         "frames_with_profile": sum(1 for r in rows if "tau_line_integral_px" in r),
         **vstats,
+        "u_video_m_s": u_med_px * scale if (u_med_px is not None and scale) else None,  # p/ comparar com --wind/--era5
         "tau_line_integral_px_median": li_med,
         "relative_emission_px2_s_median": med("relative_emission_px2_s"),
         "saturated_frac_median": med("saturated_frac"),
@@ -348,13 +377,14 @@ def process_video(seg_dir, source, dparams, pparams, max_side, scale, u_ap, mee,
     }
     summary["warnings"] = ([] if vstats["u_significant"] or u_ap is not None else
                            ["U medido no vídeo não é distinguível de zero (movimento da câmera/ruído "
-                            "domina): Q não calculado; informe --wind"])
+                            "domina): Q não calculado; informe --wind ou --era5"])
     summary["warnings"] += warnings_for({
         "smoke_tone": max(set(t := [r.get("smoke_tone") for r in rows if r.get("smoke_tone")]),
                           key=t.count) if any(r.get("smoke_tone") for r in rows) else None,
         "saturated_frac": summary["saturated_frac_median"] or 0,
         "section_cv": med("section_cv") or 0,
     })
+    add_wind(summary, wind)
 
     out = seg_dir / "emission"
     out.mkdir(exist_ok=True)
@@ -400,8 +430,20 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--scale", type=float, default=None,
                     help="Metros por pixel na distância da pluma (padrão: scale/scale.json, se existir).")
     ap.add_argument("--wind", type=float, default=None, help="Velocidade do vento na altura da pluma (m/s).")
-    ap.add_argument("--wind-angle", type=float, default=90.0,
-                    help="Ângulo (graus) entre o vento e a linha de visada da câmera (90 = perpendicular).")
+    ap.add_argument("--wind-angle", type=float, default=None,
+                    help="Ângulo (graus) entre o vento e a linha de visada da câmera (padrão 90 = perpendicular).")
+    era5 = ap.add_argument_group("vento do ERA5 (opcional; ver wind.py)")
+    era5.add_argument("--era5", type=Path, default=None,
+                      help="Arquivo .nc ou .zip do ERA5 (u10/v10, u100/v100, blh) no local da fonte.")
+    era5.add_argument("--era5-time", default=None,
+                      help="Horário da imagem/vídeo em ISO 8601, UTC ou com fuso (ex.: 2021-01-18T09:00-05:00).")
+    era5.add_argument("--lat", type=float, default=None, help="Latitude da fonte (padrão: centro da grade).")
+    era5.add_argument("--lon", type=float, default=None, help="Longitude da fonte (oeste negativo).")
+    era5.add_argument("--plume-height", type=float, default=100.0,
+                      help="Altura da pluma acima do solo nas seções medidas (m, padrão 100).")
+    era5.add_argument("--camera-azimuth", type=float, default=None,
+                      help="Direção para onde a câmera aponta (graus a partir do norte); dá o ângulo "
+                           "vento-visada a partir da direção do vento do ERA5.")
     ap.add_argument("--smoke-type", "--mee", dest="mee", type=parse_mee, default=SMOKE_TYPES["biomassa"],
                     metavar="TIPO", help=f"Tipo de fumaça ({', '.join(SMOKE_TYPES)}) ou k_ext em m²/g "
                                          "(padrão: biomassa, 4 m²/g).")
@@ -416,9 +458,46 @@ def parse_args() -> argparse.Namespace:
     args = ap.parse_args()
     if args.source and len(args.seg_dirs) > 1:
         ap.error("--source só pode ser usado com um único diretório")
-    if not 0 < args.wind_angle <= 90:
+    if args.wind_angle is not None and not 0 < args.wind_angle <= 90:
         ap.error("--wind-angle deve estar em (0, 90]")
+    if args.wind is not None and args.era5 is not None:
+        ap.error("use --wind ou --era5, não os dois")
+    if args.era5 is None and any(v is not None for v in (args.era5_time, args.lat, args.lon, args.camera_azimuth)):
+        ap.error("--era5-time, --lat, --lon e --camera-azimuth só valem com --era5")
+    if args.camera_azimuth is not None and args.wind_angle is not None:
+        ap.error("use --camera-azimuth ou --wind-angle, não os dois")
+    if args.plume_height <= 0:
+        ap.error("--plume-height deve ser positivo")
     return args
+
+
+def resolve_wind(args) -> tuple[float | None, dict | None]:
+    """U_ap (m/s) a partir de --wind ou do ERA5, e o bloco "wind" do JSON (só com ERA5).
+
+    Sem --wind e sem --era5 devolve (None, None): o resultado fica relativo ou,
+    em vídeo, usa o U medido pelo fluxo óptico — como antes.
+    """
+    angle = args.wind_angle if args.wind_angle is not None else 90.0
+    if args.wind is not None:
+        return args.wind * np.sin(np.radians(angle)), None
+    if args.era5 is None:
+        return None, None
+    w = era5_wind(args.era5, args.era5_time, args.lat, args.lon, args.plume_height)
+    if args.camera_azimuth is not None:
+        angle = angle_to_line_of_sight(w["direction_from_deg"], args.camera_azimuth)
+        w["camera_azimuth_deg"] = args.camera_azimuth
+    w["wind_angle_deg"] = angle
+    if angle < 5.0:  # vento quase na linha de visada: U_ap ~ 0 e Q sem sentido
+        w["u_apparent_m_s"] = None
+        w["warnings"].append(f"vento quase paralelo à linha de visada ({angle:.0f}°): Q não calculado")
+        return None, w
+    if angle < MIN_VIEW_ANGLE:
+        w["warnings"].append(f"ângulo vento-visada pequeno ({angle:.0f}°): U_ap = U sen(θ) é muito sensível "
+                             "a erros na direção do vento")
+    sin_t = float(np.sin(np.radians(angle)))
+    w["u_apparent_m_s"] = w["speed_m_s"] * sin_t
+    w["u_apparent_range_m_s"] = [u * sin_t for u in w["speed_range_m_s"]]
+    return w["u_apparent_m_s"], w
 
 
 def fmt(v, spec=".3g"):
@@ -432,7 +511,17 @@ def main() -> int:
     dparams = DensityParams(smoke_color=args.smoke_color)
     pparams = DiffusionParams(weight="tau", n_bins=args.bins, fit_range=tuple(args.fit_range),
                               source_xy=tuple(args.source_xy) if args.source_xy else None)
-    u_ap = args.wind * np.sin(np.radians(args.wind_angle)) if args.wind is not None else None
+    try:
+        u_ap, wind = resolve_wind(args)
+    except (RuntimeError, ValueError, OSError) as e:  # só acontece quando --era5 foi pedido
+        print(f"[erro] ERA5: {e}", file=sys.stderr)
+        return 1
+    if wind is not None:
+        print(f"    vento ERA5 ({wind['time_utc']}, {wind['lat']:.4f}, {wind['lon']:.4f}): "
+              f"{wind['speed_m_s']:.2f} m/s a {wind['height_used_m']:.0f} m "
+              f"(faixa {wind['speed_range_m_s'][0]:.2f}-{wind['speed_range_m_s'][1]:.2f}), "
+              f"vindo de {wind['direction_from_deg']:.0f}° | ângulo com a visada {wind['wind_angle_deg']:.0f}° "
+              f"| U_ap {fmt(wind['u_apparent_m_s'], '.2f')} m/s")
     seg_dirs = find_seg_dirs(args.seg_dirs)
     if not seg_dirs:
         print("Nenhum diretório de segmentação encontrado.", file=sys.stderr)
@@ -447,14 +536,14 @@ def main() -> int:
             if (d / "masks").is_dir():
                 print(f"[vídeo] {d.name}")
                 s = process_video(d, source, dparams, pparams, args.max_side, scale, u_ap, args.mee,
-                                  args.stride or stride or 1, args.every, args.flow_dt)
+                                  args.stride or stride or 1, args.every, args.flow_dt, wind)
                 print(f"    ∫τdy {fmt(s['tau_line_integral_px_median'])} px | U {fmt(s['u_px_s_median'])} px/s"
                       f" | emissão relativa {fmt(s['relative_emission_px2_s_median'])} px²/s"
                       + (f" | Q {s['emission_kg_s']:.3g} kg/s ({s['emission_t_h']:.3g} t/h)"
                          if "emission_kg_s" in s else ""))
                 warns = s["warnings"]
             else:
-                r = process_image(d, source, dparams, pparams, args.max_side, scale, u_ap, args.mee)
+                r = process_image(d, source, dparams, pparams, args.max_side, scale, u_ap, args.mee, wind)
                 if "error" in r:
                     print(f"[imagem] {d.name}: {r['error']}")
                     continue
@@ -465,10 +554,14 @@ def main() -> int:
                     lo, hi = r["emission_kg_s_range"]
                     msg += (f" | Q {r['emission_kg_s']:.3g} kg/s = {r['emission_t_h']:.3g} t/h "
                             f"(k_ext: {lo:.3g}-{hi:.3g} kg/s)")
+                    if "emission_kg_s_wind_range" in r:
+                        wlo, whi = r["emission_kg_s_wind_range"]
+                        msg += f" (vento ERA5: {wlo:.3g}-{whi:.3g} kg/s)"
                 elif "mass_per_length_kg_m" in r:
-                    msg += f" | {r['mass_per_length_kg_m']:.3g} kg/m (falta --wind para Q)"
+                    msg += f" | {r['mass_per_length_kg_m']:.3g} kg/m (falta --wind ou --era5 para Q)"
                 else:
-                    msg += " | relativo (falta --scale e --wind para kg/s)"
+                    msg += (" | relativo (falta --scale para kg/s)" if u_ap is not None else
+                            " | relativo (falta --scale e --wind/--era5 para kg/s)")
                 print(msg)
                 warns = r["warnings"]
             for w in warns:
